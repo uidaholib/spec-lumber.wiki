@@ -22,7 +22,9 @@ You can use any image from our digital collections as the cover image for your b
 1. Add the objectid for the image you're using. This is the final portion of an items web url, minus the extension. 
 2. Add the collection's url path in a `cover-image-collection` variable
 
-*EXAMPLE* If you wanted to include [this image](https://www.lib.uidaho.edu/digital/archivalidaho/items/archivalidaho904.html), you would:
+*EXAMPLE* 
+
+If you wanted to include [this image](https://www.lib.uidaho.edu/digital/archivalidaho/items/archivalidaho904.html), you would:
 - enter `archivalidaho904` in the `cover-image variable` 
 - enter `archivalidaho` in the `cover-image-collection` variable. 
 
@@ -30,7 +32,9 @@ You can use any image from our digital collections as the cover image for your b
 
 3. Add the collection's CONTENTdm path in a `cover-image-cdm-collection` variable
 
-*EXAMPLE* If you were including [this item](https://www.lib.uidaho.edu/digital/crbp/items/crbp1327.html) you would
+*EXAMPLE* 
+
+If you were including [this item](https://www.lib.uidaho.edu/digital/crbp/items/crbp1327.html) you would
 - enter `crbproj` in the `cover-image-cdm-collection` variable
 - enter `crbp` in the `cover-image-collection` variable. 
 - enter `crbp1327` in the `cover-image` variable
