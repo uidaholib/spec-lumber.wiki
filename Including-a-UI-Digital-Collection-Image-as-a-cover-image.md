@@ -6,7 +6,7 @@ You can use any image from our digital collections as the cover image for your b
   - *EXAMPLE* To keep with our example from above, you would enter `archivalidaho` in the `cover-image-collection` variable. 
 
 Full example, with a `cover-image-cdm-collection`
-> ---
+``` ---
 title: Oh Dam! it's John Day Lock and Dam
 date: 2020-03-16
 tags: ["ohdam","ohdam!","dam","dams","hydraulic","electricity","water","irrigation","ColumbiaRiver","ColumbiaRiverBasin"]
@@ -15,4 +15,4 @@ cover-image-cdm-collection: crbproj
 cover-image-collection: crbp
 cover-image: crbp1234
 categories: ["Oh Dam!"]
----
+---```
