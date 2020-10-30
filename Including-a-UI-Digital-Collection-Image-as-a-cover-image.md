@@ -8,7 +8,7 @@ You can use any image from our digital collections as the cover image for your b
 ***IMPORTANT NOTE:*** Sometimes the url path for a collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add one more variable -- follow step 3 below. 
 
 3. Add the collection's CONTENTdm path in a `cover-image-cdm-collection` variable
-  - *EXAMPLE* If you were including this item <https://www.lib.uidaho.edu/digital/crbp/items/crbp1327.html> you would enter from  `crbproj` in the `cover-image-cdm-collection` variable and `crbp` in the cover-image-collection variable. 
+  - *EXAMPLE* If you were including [this item](https://www.lib.uidaho.edu/digital/crbp/items/crbp1327.html) you would enter from  `crbproj` in the `cover-image-cdm-collection` variable and `crbp` in the cover-image-collection variable. 
  
 
 ### Collections where collection and cdm-collection diverge:
