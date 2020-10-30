@@ -34,12 +34,13 @@ tags: ["cattle","guards","ccc"]
 subtitle: 
 cover-image-collection: archivalidaho
 cover-image: archivalidaho904
----```
-
+---
+```
 
 Full example, with a `cover-image-cdm-collection`
 
-```---
+```
+---
 title: Oh Dam! it's John Day Lock and Dam
 date: 2020-03-16
 tags: ["ohdam","ohdam!","dam","dams","hydraulic","electricity","water","irrigation","ColumbiaRiver","ColumbiaRiverBasin"]
@@ -48,4 +49,6 @@ cover-image-cdm-collection: crbproj
 cover-image-collection: crbp
 cover-image: crbp1234
 categories: ["Oh Dam!"]
----```
+---
+```
+
