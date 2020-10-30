@@ -25,6 +25,7 @@ You can use any image from our digital collections as the cover image for your b
   - *Collection* = `crbp` | *CONTENTdm Collection* == `crbproj`
 
 Full example, with a `cover-image-collection`
+
 ```
 ---
 title: Cattle guards 
@@ -37,8 +38,8 @@ cover-image: archivalidaho904
 
 
 Full example, with a `cover-image-cdm-collection`
-```
----
+
+```---
 title: Oh Dam! it's John Day Lock and Dam
 date: 2020-03-16
 tags: ["ohdam","ohdam!","dam","dams","hydraulic","electricity","water","irrigation","ColumbiaRiver","ColumbiaRiverBasin"]
