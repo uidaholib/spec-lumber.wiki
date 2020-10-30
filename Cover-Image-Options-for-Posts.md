@@ -44,7 +44,7 @@ If you were including [this item](https://www.lib.uidaho.edu/digital/crbp/items/
 
 *(if you run into others, please add them here!)*
 
-- Columbia River Basin Project 
+- Army Corps of Engineers and PNW Dam Construction Photographs(https://www.lib.uidaho.edu/digital/crbp/) 
   - *Collection* = `crbp` | *CONTENTdm Collection* == `crbproj`
 
 Full example, with a `cover-image-collection`
