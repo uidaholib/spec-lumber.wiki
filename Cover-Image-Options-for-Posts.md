@@ -1,3 +1,22 @@
+The cover image for posts determine the image that your post will be linked with in the browse page, the post listing pages (like the home page), and on the post's top itself. There are three options for including images here. 
+
+## Including an image from the lumber blog collection
+
+Simply add the object id of the image you'd like to include in the `cover-image` variable` 
+
+*EXAMPLE* 
+  - add `lumber023` to the `cover-image` variable in the frontmatter of your post.
+
+## Including an external image as your cover image
+
+Simply add the image link in the `cover-image` variable. 
+
+*EXAMPLE* 
+  - If you wanted to include a picture of this handsome gentleman, you'd add `https://imagesvc.meredithcorp.io/v3/mm/image?q=85&c=sc&poi=face&w=1482&h=988&url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F6%2F2015%2F07%2Fjoe-dirt-2.jpg` to your `cover-image` variable
+
+
+## Including a UI Digital Collection Image as a cover image
+
 You can use any image from our digital collections as the cover image for your blog poast. You do so via the frontmatter in your blog post. 
 
 1. Add the objectid for the image you're using. This is the final portion of an items web url, minus the extension. 
