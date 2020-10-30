@@ -6,7 +6,8 @@
   - full example: `rake new_post title="Don't you Forget Your Mask" tags="['masks', 'spanish flu']" cover_image="lumber014" subtitle="keep it 
   - If there are any issues, you'll get a notification in the command line. 
 4. Check the new post you've created in 
-5. Write your content in the markdown file. If you're importing the content from Word, make sure and clean it first. [Here's a text cleaner](https://jhy.io/tools/convert-word-to-plain-text)
+5. Write your content in the markdown file. 
+  - *NOTE:* If you're importing the content from Word, make sure and clean it first. [Here's a text cleaner](https://jhy.io/tools/convert-word-to-plain-text)
 6. If you want to add images or other features in the text, check here for your options. 
 7. Check your post using the jekyll test server
 8. Commit your changes ince everything looks good and all the links and images are working
