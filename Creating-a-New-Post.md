@@ -1,5 +1,5 @@
 1. If necessary, [prepare images or other media file for use on blog](Prepare-images-or-other-media-file-for-use-on-blog). [Generate derivatives, deposit files in shared drive)
-2. If necessary, add items to the Harvester collection spreadhseet. 
+2. If necessary, [add items to the Harvester collection spreadsheet](https://github.com/uidaholib/spec-lumber/wiki/Add-items-to-the-harvester-collection). 
 3. Create a new post by typing the following rake task into the commandline --> `rake new_post title="a title for the blog post"`
   - This will create a new markdon (.md) file in the _posts director with a title and date assigned.  
   - You can also add these other variables into the rake task `tags`, `cover-image`, and `subtitle`
