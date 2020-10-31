@@ -48,7 +48,9 @@ To add multiple images, just add more objectids, as detailed above, separated by
 
 ### Some possible issues
 
-This command is iterating over JSON files that can be found in the **_data/digcoll/** folder. This data may not be totally current, or it may not be set up to serve your needs. 
+This command is iterating over JSON files that can be found in the **_data/digcoll/** folder. This data may not be totally current, or it may not be set up to serve your needs. It's possible the collection itself may need updating (check the branch and see when it was last updated, and if it needs it, go ahead and merge the master and then let Olivia know). 
+
+It's also possible that the data included isn't up to date with the data from the collection. In which case, you'd just need to download the json file for the collection from [our data lake page](https://www.lib.uidaho.edu/digital/data/), rename it with the url path of the collection, and update the repository.
 
 This command is also based on collections that have items in CONTENTdm. If you're trying to include items from a stand alone collection, like 1918flu, you'll need to treat the item like an external link, using both the 'caption' and 'link' variables to make it accessible and grabbing the image link from the image on the item page. 
 
