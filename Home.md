@@ -1,4 +1,4 @@
-Welcome to the Idaho Harvester wiki!
+## Welcome to the Idaho Harvester Blog & Working Collection Wiki
 
 This wiki should answer questions regarding the style and coding practices required for contributing to the University of Idaho Library's Harvester Blog.
 
