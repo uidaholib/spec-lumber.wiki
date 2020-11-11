@@ -10,7 +10,7 @@
   - *NOTE:* If you're importing the content from Word, make sure and clean it first. [Here's a text cleaner](https://jhy.io/tools/convert-word-to-plain-text)
   - If you want to add images from the collection, from external places or from our digital collections, you can. Check out [all your options for including images](https://github.com/uidaholib/spec-lumber/wiki/Including-Images-in-a-Post) 
   - There are [other features to include](https://github.com/uidaholib/spec-lumber/wiki/Other-Features-That-Can-Be-Included-in-a-Blog-Post) as well, including embedded PDFS, embedded videos, and various Bootstrap features.
-7. Check your post using the Jekyll test server -- i.e. run the test server by putting `jekyll s` in the command-line.
+7. Check your post using the Jekyll test server -- i.e. run the test server by putting `jekyll s` in the command-line. [If get Bundler Gem Not Found type "bundle update"]
 8. Commit your changes once everything looks good and all the links and images are working for your post and for the collection item(s) if you added any.
 9. Push your changes to the GitHub repository. 
 10. Your new post should be live within a couple of minutes.
