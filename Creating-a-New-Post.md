@@ -3,7 +3,7 @@
 3. Create a new post by typing the following rake task into the command-line --> `rake new_post title="a title for the blog post"`
   - This will create a new markdon (.md) file in the _posts director with a title and date assigned.  
   - You can also add these other variables into the rake task `tags`, `cover-image`, and `subtitle`
-  - full example: `rake new_post title="Don't you Forget Your Mask" tags="['masks', 'spanish flu']" cover_image="lumber014" subtitle="keep it 
+  - full example: `rake new_post title="Don't you Forget Your Mask" tags="['masks', 'spanish flu']" cover_image="lumber014" subtitle="keep it"` 
   - If there are any issues, you'll get a notification in the command line. 
 4. Check the new post you've created in 
 5. Write your content in the markdown file. 
