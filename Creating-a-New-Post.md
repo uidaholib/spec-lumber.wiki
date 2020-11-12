@@ -5,7 +5,7 @@
   - You can also add these other variables into the rake task `tags`, `cover-image`, and `subtitle`
   - full example: `rake new_post title="Don't you Forget Your Mask" tags="['masks', 'spanish flu']" cover_image="lumber014" subtitle="keep it"` 
   - If there are any issues, you'll get a notification in the command line. 
-4. Check the new post you've created in 
+4. Check the new post you've created in `_posts/`
 5. Write your content in the markdown file. 
   - *NOTE:* If you're importing the content from Word, make sure and clean it first. [Here's a text cleaner](https://jhy.io/tools/convert-word-to-plain-text)
   - If you want to add images from the collection, from external places or from our digital collections, you can. Check out [all your options for including images](https://github.com/uidaholib/spec-lumber/wiki/Including-Images-in-a-Post) 
