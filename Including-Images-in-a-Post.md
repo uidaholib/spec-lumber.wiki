@@ -8,7 +8,7 @@ To include an image from the lumber blog collection, use this command:
 
 To include an image from an external source, you'd use the same command, but paste the image link in the `objectid` variable and add a caption to your item by adding a `caption` variable:
 
-> {% include feature/image.html objectid="{THE_IMAGE_LINK_OF_THE_IMAGE_YOU_WANT}" caption="{YOUR_CAPTION_DESCRIBING_THE_IMAGE}" %}
+> {% include feature/image.html objectid="{THE_IMAGE_LINK_OF_THE_IMAGE_YOU_WANT}" link="{THE_LINK_TO_THE_PAGE_WITH_THE_IMAGE_YOU_WANT}"  caption="{YOUR_CAPTION_DESCRIBING_THE_IMAGE}" %}
 
 Other options for this include command include:
 
