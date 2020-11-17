@@ -12,3 +12,6 @@ This wiki should answer questions regarding the style and coding practices requi
 - [Cover Image Options](https://github.com/uidaholib/spec-lumber/wiki/Cover-Image-Options-for-Posts)
 - [Including Images in a Post](https://github.com/uidaholib/spec-lumber/wiki/Including-Images-in-a-Post)
 - [Other *Include* Features for enhancing blog posts](https://github.com/uidaholib/spec-lumber/wiki/Other-Features-That-Can-Be-Included-in-a-Blog-Post)
+
+### Common Errors and Fixes (Troubleshooting Guide)
+- [Common Errors and Fixes](https://github.com/uidaholib/spec-lumber/wiki/Common-Errors-and-Fixes)
