@@ -4,6 +4,8 @@
 
 **Solution:** type "bundle update" into the terminal and hit Enter. Then, try to run jekyll again - it should work now.
 
+**Other Solution** instead of jekyll s, type `bundle exec jekyll s` -- that will let the bundler run the repository with the specific plugins needed. 
+
 ### unable to generate derivatives
 
 **Error:** when you open the terminal and attempt to generate derivatives, it gives you an error.
