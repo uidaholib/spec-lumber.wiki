@@ -44,7 +44,13 @@ To add multiple images, just add more objectids, as detailed above, separated by
 ***IMPORTANT NOTE:*** Sometimes the url path for a collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add one more variable -- like so: 
 
 > {% include feature/digital-image.html objectid="crbp1234" cdm-collection="crbproj" collection="crbp" %}
+
+> {% include feature/digital-image.html objectid="nwpostcards640" collection="postcards"  cdm-collection="nwpostcards" %}
  
+#### Collections with issues like the above
+
+1. Northwest Postcards -- collection="postcards"  cdm-collection="nwpostcards"
+2. Columbia River Basin Project: Dam Construction in the Pacific Northwest -- cdm-collection="crbproj" collection="crbp"
 
 ### Some possible issues
 
