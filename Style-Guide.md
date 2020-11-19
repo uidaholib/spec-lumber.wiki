@@ -11,7 +11,7 @@
 * **sample topics**: history of mining, logging, wilderness, women's history in Idaho, etc.
 * **linking to digital collections**: ??
 * **examples of existing content**: Mining Mondays, Oh Dam!, Women's Recreation Wednesday, Wilderness Wednesday
-* **tags**: use the Getty Art and Architecture for image pages (i.e. when adding to the metadata csv) but we can make up whatever we want for the posts. Always use the plural version of a word. Only capitalize if it's a proper name. Add spaces to multi-word tags. 
+* **tags**: use the Getty Art and Architecture for image pages (i.e. when adding to the metadata csv) but we can make up whatever we want for the posts. Always use the plural version of a word. Only capitalize if it's a proper name. Add spaces to multi-word tags. Avoid tags that are unhelpful: Idaho, Moscow, University of Idaho, Special Collections, etc.
 * **home page written preview**: make sure the first thing in a post is a paragraph summary of the post? so when a little bit of text previews on the home page, it looks good?
 
 ### Tumblr
