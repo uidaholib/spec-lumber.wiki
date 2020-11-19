@@ -11,5 +11,5 @@
 * **number of photos**: one
 * **length of content**: one paragraph
 * **sample topics**: national and university anniversaries, important and fun days (Statehood Day, National Pet Day, Pi Day, etc.), funny or interesting images
-* **linking to digital collection**:after text of post, write: "Photo courtesy of [Collection Title], [box/folder number], [Object ID]" and embed links where appropriate
+* **linking to digital collection**: after text of post, write: "Photo courtesy of [Collection Title], [box/folder number], [Object ID]" and embed links where appropriate
 * **examples of existing content**: Flowery Fridays, Mountainous Mondays, Now and Then
