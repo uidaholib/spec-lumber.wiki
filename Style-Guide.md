@@ -19,3 +19,7 @@
      * link to the Digital Collection home page on the Collection Title
      * link to the object page on the Object
 * **examples of existing content**: Flowery Fridays, Mountainous Mondays, Now and Then
+
+|field|Blog|Tumblr|
+|-----|----|------|
+|general|long, research-based|short, photo-based|
