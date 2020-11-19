@@ -26,5 +26,5 @@
 |**number of photos**|one or more|one|
 |**length of content**|two or more paragraphs|one paragraph|
 |**sample topics**|history of mining, logging, wilderness, women's history in Idaho, etc.|national and university anniversaries, important and fun days (Statehood Day, National Pet Day, Pi Day, etc.), funny or interesting images|
-|**linking to digital collections**|after text of post, write: "Photo courtesy of [Collection Title], [box/folder number], [Object ID]" and add links to each where appropriate|same as Blog|
+|**linking to digital collections**||after text of post, write: "Photo courtesy of [Collection Title], [box/folder number], [Object ID]" and embed links where appropriate|
 |**examples of existing content**|Oh Dam!, Women's Recreation Wednesday, Wilderness Wednesday|Flowery Fridays, Mountainous Mondays, Now and Then|
