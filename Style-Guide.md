@@ -12,7 +12,7 @@
 * **linking to digital collections**: ??
 * **examples of existing content**: Mining Mondays, Oh Dam!, Women's Recreation Wednesday, Wilderness Wednesday
 * **tags**: use the Getty Art and Architecture for image pages (i.e. when adding to the metadata csv) but we can make up whatever we want for the posts. Always use the plural version of a word. Only capitalize if it's a proper name. Add spaces to multi-word tags. 
-* **preview**: make sure the first thing in a post is a paragraph summary of the post? so when it previews, it looks good?
+* **home page written preview**: make sure the first thing in a post is a paragraph summary of the post? so when a little bit of text previews on the home page, it looks good?
 
 ### Tumblr
 * **length of post and type of content**: short, photo-based
