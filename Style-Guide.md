@@ -22,4 +22,6 @@
 
 |**field**|**Blog**|**Tumblr**|
 |-----|----|------|
-|general|long, research-based|short, photo-based|
+|**general**|long, research-based|short, photo-based|
+|**number of photos**|one or more|one|
+|**length of content**|two or more paragraphs|one paragraph|
