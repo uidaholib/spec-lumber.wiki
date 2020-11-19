@@ -25,3 +25,4 @@
 |**general**|long, research-based|short, photo-based|
 |**number of photos**|one or more|one|
 |**length of content**|two or more paragraphs|one paragraph|
+|**sample topics**|history of mining, logging, wilderness, women's history in Idaho, etc.|national and university anniversaries, important and fun days (Statehood Day, National Pet Day, Pi Day, etc.), funny or interesting images|
