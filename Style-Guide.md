@@ -1,4 +1,6 @@
-# Blog
+# written version
+
+### Blog
 * **length of post and type of content**: long, research-based
 * **number of photos**: one or more
 * **length of content**: two paragraphs or more
@@ -8,7 +10,7 @@
      * list the collections are pulled from
 * **examples of existing content**: Mining Mondays, Oh Dam!, Women's Recreation Wednesday, Wilderness Wednesday
 
-# Tumblr
+### Tumblr
 * **length of post and type of content**: short, photo-based
 * **number of photos**: one
 * **length of content**: one paragraph
