@@ -3,7 +3,7 @@
 * **number of photos**: one or more
 * **length of content**: two paragraphs or more
 * **sample topics**: history of mining, logging, wilderness, women's history in Idaho, etc.
-* **linking to digital collections**: 
+* **linking to digital collections**: ??
 * **examples of existing content**: Mining Mondays, Oh Dam!, Women's Recreation Wednesday, Wilderness Wednesday
 
 ### Tumblr
