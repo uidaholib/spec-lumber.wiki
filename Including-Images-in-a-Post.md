@@ -29,7 +29,7 @@ To include multiple images, add additional objectids to the `objectid` variable 
 This will separate each image into an evenly spaced figure in one row on the page. 
 
 
-## Including images from Digital Collections by Using *include feature/digital-image.html* 
+## Including images from Digital Collections by using *include feature/digital-image.html* 
 
 This command functions basically the same as the above command, except in order for it to pull images from our data, you'll need to include additional variables. 
 
@@ -49,8 +49,12 @@ To add multiple images, just add more objectids, as detailed above, separated by
  
 #### Collections with issues like the above
 
-1. Northwest Postcards -- collection="postcards"  cdm-collection="nwpostcards"
-2. Columbia River Basin Project: Dam Construction in the Pacific Northwest -- cdm-collection="crbproj" collection="crbp"
+1. Northwest Postcards: 
+     * collection="postcards"
+     * cdm-collection="nwpostcards"
+2. Columbia River Basin Project: Dam Construction in the Pacific Northwest
+     * collection="crbp"
+     * cdm-collection="crbproj"
 
 ### Some possible issues
 
