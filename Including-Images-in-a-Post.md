@@ -49,12 +49,16 @@ To add multiple images, just add more objectids, as detailed above, separated by
  
 #### Collections with issues like the above
 
-1. Northwest Postcards: 
-     * collection="postcards"
-     * cdm-collection="nwpostcards"
+1. Barnard Stockbridge Collection: 
+     * collection="barstock"
+     * cdm-collection="bar-stock"
 2. Columbia River Basin Project: Dam Construction in the Pacific Northwest
      * collection="crbp"
      * cdm-collection="crbproj"
+3. Northwest Postcards: 
+     * collection="postcards"
+     * cdm-collection="nwpostcards"
+
 
 ### Some possible issues
 
