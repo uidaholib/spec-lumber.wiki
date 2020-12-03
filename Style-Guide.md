@@ -1,6 +1,7 @@
 ### General
 * **scanning**
-     * scan images at 2000-2500 pixels on the long edge. Save as .jpg
+     * scan images at 6000 pixels on the long edge. Save as TIFF and place in "Archives" Folder in Webpages Directory
+     * Convert to .jpg so that it is 2500 pixels on long edge
      * scan text at 150 dpi, unless it has an illustration, then go with 2000-2500 pixels on long edge. Save as .jpg
      * scan **everything** again at high-resolution for the Archive drive. Aim for 6000 pixels on the long edge. Save as .tiff
 
