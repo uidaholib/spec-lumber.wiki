@@ -2,6 +2,8 @@
 
 To create a series, you need to create a new Markdown file in the _series folder. Just copy one of those included, then fill it out with your new information. 
 
+**The File must be named with proper naming conventions!! This means, no spaces or weird characters and the filename should be all lowercase**
+
 Here's how one looks: 
 
 ```
