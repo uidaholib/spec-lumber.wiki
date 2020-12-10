@@ -11,3 +11,9 @@
 **Error:** when you open the terminal and attempt to generate derivatives, it gives you an error.
 
 **Solution:** make sure the file names of the images do not contain any spaces or dashes (underscores are allowed)
+
+### PDF include doesn't work
+
+**Error:** you added an include to a PDF but when you preview the post in Jekyll, it doesn't show up.
+
+**Solution:** the PDF will not show up in the test server (just running Jekyll s). It will only appear once it's live on the harvester.lib.uidaho.edu site.
