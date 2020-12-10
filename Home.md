@@ -5,6 +5,7 @@ This wiki should answer questions regarding the style and coding practices requi
 ### Preparing Items for the Collection
 
 - [Prepare items for use in collection](https://github.com/uidaholib/spec-lumber/wiki/Prepare-images-or-other-media-file-for-use-on-blog)
+  - [NEW VERSION - not yet ready](https://github.com/uidaholib/spec-lumber/wiki/A-NEW-VERISON-OF-Prepare-images-or-other-media-file-for-use-on-blog)
 - [Add items to collection spreadsheet](https://github.com/uidaholib/spec-lumber/wiki/Add-items-to-the-harvester-collection)
 
 ### Writing Posts
