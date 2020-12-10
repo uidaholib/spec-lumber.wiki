@@ -6,17 +6,11 @@
 
 **Other Solution:** instead of jekyll s, type `bundle exec jekyll s` -- that will let the bundler run the repository with the specific plugins needed.
 
-***
- 
-
 ## unable to generate derivatives
 
 **Error:** when you open the terminal and attempt to generate derivatives, it gives you an error.
 
 **Solution:** make sure the file names of the images do not contain any spaces or dashes (underscores are allowed)
-
-***
-
 
 ## PDF include doesn't work
 
