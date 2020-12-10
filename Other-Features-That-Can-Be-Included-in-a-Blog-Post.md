@@ -9,6 +9,9 @@ Embed a PDF using the browser based reader so users can scroll and download the 
 
 *Example*
 >{% include feature/item-pdf-embed.html objectid="lumber189"  width="25" %}
+
+### Note about PDF include
+- the PDF will not show up in the test server (just running Jekyll s). It will only appear once it's live on the harvester.lib.uidaho.edu site. 
  
 ## Video
 
