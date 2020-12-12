@@ -1,3 +1,5 @@
+To prep media for the blog, it should be put into the "objects/archives" folder to ensure the correct access files are generated and the preservation files are captured:
+
 1. Scan, copy, or create object files. Newly scanned materials should be in TIFF format. Create PDF in advance if necessary. 
 2. Check object filenames. They should be lowercase with no spaces or weird characters. Dash `-` or underscore `_` are okay.
 3. Open the spec-lumber folder on your local computer. 
