@@ -17,3 +17,15 @@
 **Error:** you added an include to a PDF but when you preview the post in Jekyll, it doesn't show up.
 
 **Solution:** the PDF will not show up in the test server (just running Jekyll s). It will only appear once it's live on the harvester.lib.uidaho.edu site.
+
+## Some weird error from Git
+
+**Error:** Git or GitHub Desktop gives you some error message or merge message that you can't make sense of.
+
+**Solution:** If the error or merge doesn't make sense, do not push it up to GitHub--the error is only in your local copy until you Push. Often the easiest way to recover is to just start over fresh! 
+If you have changes that you need to save: copy the file(s) into another location, delete the "spec-lumber" folder (i.e. the repository), clone a fresh copy of the repository from GitHub (where the error won't exist), then copy your file back into the fresh repository. 
+(for example, you wrote a new post "_posts/2020-01-06-oh-dam.md", temporarily copy the .md file into another folder such as Downloads, then delete "spec-lumber".)
+
+![xkcd git comic](https://imgs.xkcd.com/comics/git.png)
+
+[XKCD Git](https://xkcd.com/1597/)
