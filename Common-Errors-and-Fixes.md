@@ -6,6 +6,16 @@
 
 **Other Solution:** instead of jekyll s, type `bundle exec jekyll s` -- that will let the bundler run the repository with the specific plugins needed.
 
+## Jekyll issues in general
+
+The two commands listed above should clear up most of those. So here are the hammers to throw at the issue: 
+
+- `bundle exec jekyll s` -- this will run the repo with the gems defined in Gemfile.lock
+- `bundle update` -- this will update your gem files to match those defined in the Gemfile.lock
+- Alternatively .. delete Gemfile.lock. This will let the repo remake that file based on the gems defined in your Gemfile
+  - if you do this, and then you push the change to Gemfile.lock to the repo, let us know so we're not surprised if we need to `bundle update` to get things to work.
+
+
 ## unable to generate derivatives
 
 **Error:** when you open the terminal and attempt to generate derivatives, it gives you an error.
