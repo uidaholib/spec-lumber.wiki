@@ -47,7 +47,7 @@ To add multiple images, just add more objectids, as detailed above, separated by
 
 > {% include feature/digital-image.html objectid="nwpostcards640" collection="postcards"  cdm-collection="nwpostcards" %}
  
-#### Collections with issues like the above
+#### Coomon Collections with issues like the above
 
 1. Barnard Stockbridge Collection: 
      * collection="barstock"
@@ -58,6 +58,10 @@ To add multiple images, just add more objectids, as detailed above, separated by
 3. Northwest Postcards: 
      * collection="postcards"
      * cdm-collection="nwpostcards"
+
+## all collections with differences
+
+- List of all of them [Digital collections and Paths Spreadsheet](https://docs.google.com/spreadsheets/d/1KkGi3G6CTU5q9td3S9zW8B5geaxLw1LtmMD0MIXv8oA/edit?usp=sharing)
 
 
 ### Some possible issues
