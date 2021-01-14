@@ -14,6 +14,7 @@ This wiki should answer questions regarding the style and coding practices requi
 - [Other *Include* Features for enhancing blog posts](https://github.com/uidaholib/spec-lumber/wiki/Other-Features-That-Can-Be-Included-in-a-Blog-Post)
 - [Creating a Series and Connecting Posts to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series)
 - [When to use singleitem links](https://github.com/uidaholib/spec-lumber/wiki/when-to-use-the-'singleitem'-link-and-when-not-to)
+- [List of digital collection paths](https://docs.google.com/spreadsheets/d/1KkGi3G6CTU5q9td3S9zW8B5geaxLw1LtmMD0MIXv8oA/edit?usp=sharing)
 
 ### Style Guide
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
