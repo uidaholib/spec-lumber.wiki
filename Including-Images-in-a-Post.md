@@ -58,6 +58,15 @@ To add multiple images, just add more objectids, as detailed above, separated by
 3. Northwest Postcards: 
      * collection="postcards"
      * cdm-collection="nwpostcards"
+4. Kyle Laughlin Photographs:
+     * collection="laughlin"
+     * cdm-collection="spec_kl"
+5. UI Campus Photograph Collection
+     * collection="campus"
+     * cdm-collection="pg1"
+6. University of Idaho Historical Photos
+     * collection="uihistorical"
+     * cdm-collection="spec_uihp"
 
 ## all collections with differences
 
