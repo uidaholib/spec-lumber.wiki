@@ -79,7 +79,7 @@ categories: ["Oh Dam!"]
 
 A pdf added to the lumber.csv cannot be used as the cover image for the blog post, so you will have to use a jpg. To do this, you will use the link to the jpg that was generated when you performed "rake generate_derivatives" and added to the Webpages>Library>spec>harvester>objects folder. The link you will use has two parts. 
 
-The first part is: https://webpages.uidaho.edu/library/spec/harvester/objects/
+The first part is: \https://webpages.uidaho.edu/library/spec/harvester/objects/\
 
 The second part is the file name.
 
