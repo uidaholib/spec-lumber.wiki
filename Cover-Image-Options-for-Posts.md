@@ -77,10 +77,11 @@ categories: ["Oh Dam!"]
 
 ## Using a jpg derived from a pdf
 
-A pdf added to the lumber.csv cannot be used as the cover image for the blog post, so you will have to use a jpg. To do this, you will use the link to the jpg that was generated when you "rake generate_derivatives." The link you will use has two parts. 
+A pdf added to the lumber.csv cannot be used as the cover image for the blog post, so you will have to use a jpg. To do this, you will use the link to the jpg that was generated when you performed "rake generate_derivatives" and added to the Webpages>Library>spec>harvester>objects folder. The link you will use has two parts. 
 
 The first part is: https://webpages.uidaho.edu/library/spec/harvester/objects/
-The second part is: file name
+
+The second part is the file name.
 
 For example, the link for [this image](https://webpages.uidaho.edu/library/spec/harvester/objects/mg387_03.jpg) is: 
 
