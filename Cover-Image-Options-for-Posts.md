@@ -86,3 +86,16 @@ The second part is the file's name.
 For example, the link for [this image](https://webpages.uidaho.edu/library/spec/harvester/objects/mg387_03.jpg) is: 
 
 *https://webpages.uidaho.edu/library/spec/harvester/objects/mg387_03.jpg*
+
+Full example, with a `jpg link`
+
+```
+---
+title: Minidoka Letter
+date: 2021-02-19 11:47:45 -0800
+tags: [Minidoka; concentration camps; World War II; Japanese immigrants; Japanese Americans; letters]
+subtitle: Digital Memories
+cover-image: https://webpages.uidaho.edu/library/spec/harvester/objects/mg387_03.jpg
+categories: [Digital Memories]
+---
+```
