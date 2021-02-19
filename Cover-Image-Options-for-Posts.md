@@ -81,7 +81,7 @@ A pdf added to the lumber.csv cannot be used as the cover image for the blog pos
 
 The first part is: https://webpages.uidaho.edu/library/spec/harvester/objects/
 
-The second part is the files name.
+The second part is the file's name.
 
 For example, the link for [this image](https://webpages.uidaho.edu/library/spec/harvester/objects/mg387_03.jpg) is: 
 
