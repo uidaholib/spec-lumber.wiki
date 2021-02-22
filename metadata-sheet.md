@@ -9,4 +9,15 @@
 -**creator**: OPTIONAL. this is who (or what entity) originally created the object. 
 - **description**: OPTIONAL. this is if there's any extra information about the item that wasn't appropriate to be included in the title. (ex. the title is "Main Street, Moscow." The description might include "barber shop, national bank, and Elk's Club buildings in foreground")
 - **subject**: REQUIRED. this is any subject terms from the [Getty Art and Architecture Thesaurus](https://www.getty.edu/research/tools/vocabularies/aat/). Use the simplest form of any subject, limiting to one word only (ex. "buildings" instead of "brick buildings"). This allows users to browse images based on their associated subjects and keywords. 
-- ** 
+- **location**: OPTIONAL.
+- **latitude**: OPTIONAL.
+- **longitude**: OPTIONAL.
+- **identifier**: OPTIONAL BUT RECOMMENDED. 
+- **type**: REQUIRED.
+- **format**: REQUIRED.
+- **language**: REQUIRED.
+- **rights**: REQUIRED.
+- **rightsstatement**: REQUIRED.
+- **youtubeid**: OPTIONAL.
+- **blogtitle**: OPTIONAL BUT RECOMMENDED.
+- **blogposts**: OPTIONAL BUT RECOMMENDED.
