@@ -42,6 +42,8 @@ If you have changes that you need to save: copy the file(s) into another locatio
 
 [XKCD Git](https://xkcd.com/1597/)
 
+## Broken image
+
 **Error:** An image is broken (it may not be showing a preview on the post, or it may not be downloadable, etc.)
 
 **Solution 1:** Make sure you ran rake generate_derivatives and moved images to the appropriate folders in Shared (S:)/Webpages/Library/Spec/Harvester/Objects
