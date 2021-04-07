@@ -39,3 +39,9 @@ If you have changes that you need to save: copy the file(s) into another locatio
 ![xkcd git comic](https://imgs.xkcd.com/comics/git.png)
 
 [XKCD Git](https://xkcd.com/1597/)
+
+**Error:** An image is broken (it may not be showing a preview on the post, or it may not be downloadable, etc.)
+
+**Solution 1:** Make sure you ran rake generate_derivatives and moved images to the appropriate folders in Shared (S:)/Webpages/Library/Spec/Harvester/Objects
+
+**Solution 2:** If your original file if a TIFF (ending in .tiff), in the Lumber spreadsheet, you need to put "filename.jpg" NOT "filename.tiff." This is because, when you do rake generate_derivatives, the small and thumb will be generated as jpgs, not tiffs. Thus, if you put "filename.tiff" in the spreadsheet, it won't grab the small or thumb jpgs, and the image will be broken.
