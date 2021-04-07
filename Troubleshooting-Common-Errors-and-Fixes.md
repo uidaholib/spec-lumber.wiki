@@ -26,7 +26,9 @@ The two commands listed above should clear up most of those. So here are the ham
 
 **Error:** you added an include to a PDF but when you preview the post in Jekyll, it doesn't show up.
 
-**Solution:** the PDF will not show up in the test server (just running Jekyll s). It will only appear once it's live on the harvester.lib.uidaho.edu site.
+**Solution 1:** the PDF will not show up in the test server (just running Jekyll s). It will only appear once it's live on the harvester.lib.uidaho.edu site.
+
+**Solution 2:** make sure you use the correct include command "{% include feature/item-pdf-embed.html objectid="lumber###" %}
 
 ## Some weird error from Git
 
