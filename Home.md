@@ -20,4 +20,4 @@ This wiki should answer questions regarding the style and coding practices requi
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
 
 ### Common Errors and Fixes (Troubleshooting Guide)
-- [Common Errors and Fixes](https://github.com/uidaholib/spec-lumber/wiki/Common-Errors-and-Fixes)
+- [Common Errors and Fixes](https://github.com/uidaholib/spec-lumber/wiki/Troubleshooting-Common-Errors-and-Fixes)
