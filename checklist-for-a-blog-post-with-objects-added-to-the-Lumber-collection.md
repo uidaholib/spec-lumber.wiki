@@ -25,7 +25,7 @@
 1. open Windows File Explorer
 2. add images to `Documents/GitHub/spec-lumber/objects/archives folder`
 
-### Step 3: add metadata
+### Step 3: add metadata to csv sheet
 1. add image metadata to the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet
      * NOTE: if your images are .tiff or anything other than .jpg, you **must** add the filename extension as .jpg in the metadata sheet because jpgs will be generated when you run the `rake generate_derivatives` command. This can lead to broken images in the jekyll preview and live Harvester post.
      * NOTE: file names cannot contain any spaces, or the `rake generate_derivatives` command will not work.
