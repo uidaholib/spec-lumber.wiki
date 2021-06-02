@@ -23,3 +23,6 @@
 ### Step 2: add images
 1. open Windows File Explorer
 2. add images to `Documents/GitHub/spec-lumber/objects/archives folder`
+
+### Step 3: add metadata
+1. add image metadata to the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet
