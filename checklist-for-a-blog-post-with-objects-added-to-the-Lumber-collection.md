@@ -53,7 +53,7 @@
 ### Step 7: generate derivatives of digital objects
 1. in Visual Studio Code, type `rake generate_derivatives` into the terminal and hit Enter. This should create derivatives of the digital object(s) you put into the `Documents/GitHub/spec-lumber/objects/archives` folder.
 
-### Step 8: add derivatives to the S: Drive
+### Step 8: move derivatives to S: Drive
 1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO `Shared (S:) drive/Webpages/Library/spec/harvester/objects`
      * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Use the color code: 
 
