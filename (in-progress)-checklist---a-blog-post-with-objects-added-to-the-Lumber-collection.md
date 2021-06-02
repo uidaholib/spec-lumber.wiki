@@ -1,6 +1,6 @@
 ### Harvester checklist
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/(in-progress)-checklist---a-blog-post-with-objects-added-to-the-Lumber-collection#step-1-fetch-origin)
-* add digital objects to GitHub repository
+* [add digital objects to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/(in-progress)-checklist---a-blog-post-with-objects-added-to-the-Lumber-collection#step-2-add-images)
 * add metadata to csv sheet
 * add csv sheet to GitHub repository
 * generate derivatives of digital objects
