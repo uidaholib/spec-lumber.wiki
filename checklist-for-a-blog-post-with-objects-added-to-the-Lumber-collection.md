@@ -1,5 +1,5 @@
 ### Harvester checklist
-* [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/(in-progress)-checklist---a-blog-post-with-objects-added-to-the-Lumber-collection#step-1-fetch-origin)
+* [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
 * [add digital objects to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/(in-progress)-checklist---a-blog-post-with-objects-added-to-the-Lumber-collection#step-2-add-images)
 * [add metadata to csv sheet](https://github.com/uidaholib/spec-lumber/wiki/(in-progress)-checklist---a-blog-post-with-objects-added-to-the-Lumber-collection#step-3-add-metadata)
 * add csv sheet to GitHub repository
