@@ -14,14 +14,14 @@
 
 ***
 
-### Step 1: fetch origin
+### Step 1: fetch origin from spec-lumber repository in GitHub Desktop
 1. Open GitHub Desktop
 2. Set "Current Repository" to "spec-lumber"
 3. click "fetch origin"
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image14.png)
 
-### Step 2: add images
+### Step 2: add digital objects to GitHub repository
 1. open Windows File Explorer
 2. add images to `Documents/GitHub/spec-lumber/objects/archives folder`
 
