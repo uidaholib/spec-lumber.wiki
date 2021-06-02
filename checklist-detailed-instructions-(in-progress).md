@@ -14,4 +14,6 @@
 
 ***
 
-### 
+### Step 1: fetch origin
+1. Open GitHub Desktop
+2. Set "Current Repository" to "spec-lumber"
