@@ -95,19 +95,21 @@ Here is the terminal error it will show you:
 Here is the error (should be `["category"]` with a closing bracket
 ![](https://harvester.lib.uidaho.edu/assets/img/image10.png)
 
-### Step 14: push your post!
+### Step 14: stage your changes
 1. Go to the Source Control view in Visual Studio Code
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image4.png)
 
-2. click on the "+" (plus) symbol to stash your changes
+2. click on the "+" (plus) symbol to stage your changes
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image12.png)
 
-3. once your changes are staged, add a descriptive message about what your changes are. Then click on the "checkmark" to commit your changes to your local GitHub repository on your local machine
+### Step 15: commit your changes
+1. once your changes are staged, add a descriptive message about what your changes are. Then click on the "checkmark" to commit your changes to your local GitHub repository on your local machine
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image11.png)
 
-4. open GitHub Desktop. You should see your descriptive message on the bottom left. If you've committed changes by accident, you can undo your commit here. If you want to push your commit, click on "Push Origin" at the top. This will push your commits to the cloud GitHub Repo, and will make your changes live on the Harvester website in approx. 5-10 minutes, or whenever the post is scheduled. 
+### Step 16: push your changes
+1. open GitHub Desktop. You should see your descriptive message on the bottom left. If you've committed changes by accident, you can undo your commit here. If you want to push your commit, click on "Push Origin" at the top. This will push your commits to the cloud GitHub Repo, and will make your changes live on the Harvester website in approx. 5-10 minutes, or whenever the post is scheduled. 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image2.png)
