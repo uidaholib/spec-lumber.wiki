@@ -5,7 +5,7 @@
 * [add csv sheet to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-4-add-csv-sheet-to-github-repository)
 * [generate derivatives of digital objects](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-7-generate-derivatives-of-digital-objects)
 * [move derivatives to S: Drive](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-8-move-derivatives-to-s-drive)
-* create new markdown file in Visual Studio Code
+* [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-9-create-new-markdown-file-in-visual-studio-code)
 * use correct "include" command for your digital object(s)
 * push changes
      * stage
