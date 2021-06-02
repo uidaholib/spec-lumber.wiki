@@ -17,3 +17,9 @@
 ### Step 1: fetch origin
 1. Open GitHub Desktop
 2. Set "Current Repository" to "spec-lumber"
+3. click "fetch origin"
+[ insert image ]
+
+### Step 2: add images
+1. open Windows File Explorer
+2. add images to `Documents/GitHub/spec-lumber/objects/archives folder`
