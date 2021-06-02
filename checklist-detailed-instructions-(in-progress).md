@@ -58,3 +58,8 @@
      * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Use the color code: 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image5.png)
+
+### Step 9: create new markdown file
+1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
+
+![](https://harvester.lib.uidaho.edu/assets/img/image3.png)
