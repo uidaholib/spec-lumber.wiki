@@ -63,3 +63,50 @@
 1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image3.png)
+
+     * NOTE: the "date" field at the top of the blog post is what dictates when the post goes live on Harvester. The file name (left hand menu) includes the date, but has no effect on when the post goes live. BEST PRACTICE is to match these two dates to whenever you want the post to go live. To change the file name, right-click on the file name (left hand menu) and click "Rename."
+
+### Step 10: add frontmatter to post
+1. in Visual Studio Code, open the new post you just created. Add the top fields as applicable.
+     * NOTE: tags and categories must be formatted as follows, or it will break:
+
+![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
+
+### Step 11: add images to the post
+1. to add images to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
+     `{% include feature/image.html objectid=“lumber###” %}`
+
+### Step 12: include images side-by-side
+1. to include images side-by-side, you can format the include command like this:
+     `{% include feature/image.html objectid=“lumber###;lumber###;lumber###” %}`
+
+### Step 13: preview your post
+1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
+
+![](https://harvester.lib.uidaho.edu/assets/img/image8.png)
+
+     * NOTE: the date field at the top must be set for the present day or before. If the date is set for the future, you won't be able to view the post in the preview.
+     * NOTE: if you receive a terminal error like this, it means there is an error in the code that is preventing it from fully parsing. The error will tell you which file, line, and column to look in, so you can narrow your search for the error. 
+
+Here is the terminal error it will show you:
+![](https://harvester.lib.uidaho.edu/assets/img/image6.png)
+
+Here is the error (should be `["category"]` with a closing bracket
+![](https://harvester.lib.uidaho.edu/assets/img/image10.png)
+
+### Step 14: push your post!
+1. Go to the Source Control view in Visual Studio Code
+
+![](https://harvester.lib.uidaho.edu/assets/img/image4.png)
+
+2. click on the "+" (plus) symbol to stash your changes
+
+![](https://harvester.lib.uidaho.edu/assets/img/image12.png)
+
+3. once your changes are staged, add a descriptive message about what your changes are. Then click on the "checkmark" to commit your changes to your local GitHub repository on your local machine
+
+![](https://harvester.lib.uidaho.edu/assets/img/image11.png)
+
+4. open GitHub Desktop. You should see your descriptive message on the bottom left. If you've committed changes by accident, you can undo your commit here. If you want to push your commit, click on "Push Origin" at the top. This will push your commits to the cloud GitHub Repo, and will make your changes live on the Harvester website in approx. 5-10 minutes, or whenever the post is scheduled. 
+
+![](https://harvester.lib.uidaho.edu/assets/img/image2.png)
