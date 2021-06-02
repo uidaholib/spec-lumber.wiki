@@ -77,7 +77,7 @@
 1. to add images to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
      `{% include feature/image.html objectid=“lumber###” %}`
 
-### Step 12: include images side-by-side
+### Step 12 (optional): include images side-by-side
 1. to include images side-by-side, you can format the include command like this:
      `{% include feature/image.html objectid=“lumber###;lumber###;lumber###” %}`
 
