@@ -4,7 +4,7 @@
 * [add metadata to csv sheet](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-3-add-metadata-to-csv-sheet)
 * [add csv sheet to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-4-add-csv-sheet-to-github-repository)
 * [generate derivatives of digital objects](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-7-generate-derivatives-of-digital-objects)
-* move derivatives to S: Drive
+* [move derivatives to S: Drive](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-8-move-derivatives-to-s-drive)
 * create new markdown file in Visual Studio Code
 * use correct "include" command for your digital object(s)
 * push changes
@@ -59,7 +59,7 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image5.png)
 
-### Step 9: create new markdown file
+### Step 9: create new markdown file in Visual Studio Code
 1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image3.png)
