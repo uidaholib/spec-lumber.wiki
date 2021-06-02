@@ -3,7 +3,7 @@
 * [add digital objects to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-2-add-digital-objects-to-github-repository)
 * [add metadata to csv sheet](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-3-add-metadata-to-csv-sheet)
 * [add csv sheet to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-4-add-csv-sheet-to-github-repository)
-* generate derivatives of digital objects
+* [generate derivatives of digital objects](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-7-generate-derivatives-of-digital-objects)
 * more derivatives to S: Drive
 * create new markdown file in Visual Studio Code
 * use correct "include" command for your digital object(s)
