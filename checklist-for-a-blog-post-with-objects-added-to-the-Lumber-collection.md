@@ -31,7 +31,7 @@
      * NOTE: file names cannot contain any spaces, or the `rake generate_derivatives` command will not work.
      * NOTE: file naming best practice includes only using lowercase letters, and using descriptive naming (i.e. `pg83-folder2-item5`).
 
-### Step 4: add the csv sheet to the GitHub repo
+### Step 4: add csv sheet to GitHub repository
 1. open the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet and go to `File/Download/comma-separated values (.csv)` to download the Google sheet as a csv
 2. open Windows File Explorer and navigate to `Documents/GitHub/spec-lumber/_data` and replace the existing `lumber.csv` with the csv you just downloaded from Google sheets
 
