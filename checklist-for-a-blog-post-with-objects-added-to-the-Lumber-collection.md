@@ -8,6 +8,7 @@
 * [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-9-create-new-markdown-file-in-visual-studio-code)
 * [add frontmatter to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-10-add-frontmatter-to-post)
 * [add digital objects to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-11-add-digital-objects-to-post)
+* [preview your post]https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-13-preview-your-post)
 * push changes (this is a 3-step process)
      * [stage](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-14-stage-your-changes)
      * [commit](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-15-commit-your-changes)
