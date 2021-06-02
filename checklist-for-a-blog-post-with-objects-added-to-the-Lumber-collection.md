@@ -7,7 +7,7 @@
 * [move derivatives to S: Drive](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-8-move-derivatives-to-s-drive)
 * [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-9-create-new-markdown-file-in-visual-studio-code)
 * [add frontmatter to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-10-add-frontmatter-to-post)
-* use correct "include" command for your digital object(s)
+* add digital objects to post
 * push changes
      * stage
      * commit
@@ -73,7 +73,7 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
 
-### Step 11: add images to the post
+### Step 11: add digital objects to post
 1. to add images to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
      `{% include feature/image.html objectid=“lumber###” %}`
 
