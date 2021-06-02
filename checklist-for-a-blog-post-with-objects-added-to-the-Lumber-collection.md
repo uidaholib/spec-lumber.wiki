@@ -49,8 +49,8 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/image1.png)
 
 If your terminal does NOT look like this, try the following:
-     * make sure you're viewing the "Terminal tab" (view tabs at top left of screenshot)
-     * make sure your terminal is using Bash. You can view different terminal types where it says "1: bash" in the screenshot and use the drop down menu to select the correct terminal.
+* make sure you're viewing the "Terminal tab" (view tabs at top left of screenshot)
+* make sure your terminal is using Bash. You can view different terminal types where it says "1: bash" in the screenshot and use the drop down menu to select the correct terminal.
 
 ### Step 7: generate derivatives of digital objects
 1. in Visual Studio Code, type `rake generate_derivatives` into the terminal and hit Enter. This should create derivatives of the digital object(s) you put into the `Documents/GitHub/spec-lumber/objects/archives` folder.
