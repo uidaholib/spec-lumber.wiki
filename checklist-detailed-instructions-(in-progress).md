@@ -18,7 +18,8 @@
 1. Open GitHub Desktop
 2. Set "Current Repository" to "spec-lumber"
 3. click "fetch origin"
-[ insert image ]
+
+![](https://harvester.lib.uidaho.edu/assets/img/image1.png)
 
 ### Step 2: add images
 1. open Windows File Explorer
