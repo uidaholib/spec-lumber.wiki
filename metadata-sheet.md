@@ -1,6 +1,6 @@
 ### Fields
 
-- **objectid**: REQUIRED. this is an artificial identification system. It should be "lumber###" and it cannot duplicate an existing identification number. Best practice is to look at the last one and follow the sequence to the next number.
+- **objectid**: REQUIRED. This is an artificial identification system. It should be "lumber###" (or however many numbers there are) and it cannot duplicate an existing identification number. Best practice is to look at the last one and follow the sequence to the next number.
 - **filename**: REQUIRED. this should be the name of the image file uploaded to the repository. Best practice is to copy/paste the file name from the image file, into this box. **The file extension must be included (ex. jpg, pdf, png).**
 - **source**: OPTIONAL BUT RECOMMENDED. this is the collection the image came from. 
 - **title**: REQUIRED. this is the title of the image. Typically, this information can be found in the contentdm item page, or written on the physical item itself. If this is a never-before scanned item without physical writing, create your own title by asking yourself: If you were to describe this image to someone who's never seen it, how would you describe it? (ex. "Cheerleaders at football game.")
