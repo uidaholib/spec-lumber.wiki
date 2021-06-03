@@ -4,6 +4,8 @@
 
 - **filename**: REQUIRED. this should be the name of the image file uploaded to the repository. Best practice is to copy/paste the file name from the image file, into this box. **The file extension must be included (ex. jpg, pdf).**
      * NOTE: if your images are .tiff or anything other than .jpg, you **must** add the filename extension as .jpg in the metadata sheet because jpgs will be generated when you run the `rake generate_derivatives` command. Failing to do this can lead to broken images in the jekyll preview and live Harvester.
+     * NOTE: file names cannot contain any spaces, or the `rake generate_derivatives` command will not work.
+     * NOTE: file naming best practice includes only using lowercase letters, and using descriptive naming (i.e. `pg83-folder2-item5`).
 
 - **source**: OPTIONAL BUT RECOMMENDED. this is the collection the image came from.
  
