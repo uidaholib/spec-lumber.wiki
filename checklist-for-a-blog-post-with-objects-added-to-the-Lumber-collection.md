@@ -71,6 +71,7 @@ If your terminal does NOT look like this, try the following:
 ### Step 10: add frontmatter to post
 1. in Visual Studio Code, open the new post you just created. Add the top fields as applicable.
      * NOTE: check out [Cover Images Options for Posts](https://github.com/uidaholib/spec-lumber/wiki/Cover-Image-Options-for-Posts) for more options
+     * NOTE: check out [Creating a Series and Adding a Post to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series) if your post is part of a series
      * NOTE: tags and categories must be formatted as follows, or it will break:
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
