@@ -19,7 +19,7 @@
  
 - **description**: OPTIONAL. This is if there's any extra information about the item that wasn't appropriate to be included in the title. (ex. if the title is "Main Street, Moscow" the description might include "barber shop, national bank, and Elk's Club buildings in foreground")
 
-- **subject**: REQUIRED. This is any subject terms from the [Getty Art and Architecture Thesaurus](https://www.getty.edu/research/tools/vocabularies/aat/). Use the simplest form of any subject, limiting to one word only (ex. "buildings" instead of "brick buildings"). This allows users to browse images based on their associated subjects and keywords.
+- **subject**: REQUIRED. This is any subject terms from the [Getty Art and Architecture Thesaurus](https://www.getty.edu/research/tools/vocabularies/aat/). Use the simplest form of any subject, limiting to one word only (ex. "buildings" instead of "brick buildings"). This allows users to browse images in bulk based on their associated subjects and keywords.
  
 - **location**: OPTIONAL.
 - **latitude**: OPTIONAL.
