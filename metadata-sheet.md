@@ -3,7 +3,7 @@
 - **objectid**: REQUIRED. This is an artificial identification system. It should be "lumber###" (or however many numbers there are) and it cannot duplicate an existing identification number. Best practice is to look at the last one and follow the sequence to the next number.
 
 - **filename**: REQUIRED. this should be the name of the image file uploaded to the repository. Best practice is to copy/paste the file name from the image file, into this box. **The file extension must be included (ex. jpg, pdf).**
-     * NOTE: if your images are .tiff or anything other than .jpg, you *must* add the filename extension as .jpg in the metadata sheet because jpgs will be generated when you run the `rake generate_derivatives` command. Failing to do this can lead to broken images in the jekyll preview and live Harvester.
+     * NOTE: if your images are .tiff or anything other than .jpg, you **must** add the filename extension as .jpg in the metadata sheet because jpgs will be generated when you run the `rake generate_derivatives` command. Failing to do this can lead to broken images in the jekyll preview and live Harvester.
 
 - **source**: OPTIONAL BUT RECOMMENDED. this is the collection the image came from.
  
