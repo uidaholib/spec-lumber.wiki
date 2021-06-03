@@ -9,7 +9,7 @@
 
 - **source**: OPTIONAL BUT RECOMMENDED. This is the collection the digital object came from. Best practice is to include the collection number and brief title excluding date (i.e. `MG 48 (Pontiac Mining Company Records)` or `PG 83 (George W. Tabor Photographs)`).
  
-- **title**: REQUIRED. this is the title of the image. Typically, this information can be found in the contentdm item page, or written on the physical item itself. If this is a never-before scanned item without physical writing, create your own title by asking yourself: If you were to describe this image to someone who's never seen it, how would you describe it? (ex. "Cheerleaders at football game.")
+- **title**: REQUIRED. This is the descriptive title of the image. Typically, this information can be found in the contentdm item page, or written somewhere on the physical item itself. If this is a never-before scanned item without physical writing, create your own descriptive title by asking yourself: If you were to describe this image to someone who's never seen it, how would you describe it? (ex. "Cheerleaders at football game" is more descriptive than just "cheerleaders" or "football game." The person reading the description alone should be able to picture the image in their mind based on your description.)
 
 - **date**: REQUIRED. this is the date that the object was originally created. Format the date as month/day/year with as much information as you have. If there is no date, make your best approximation and write "yes" in the next field. If you don't feel comfortable making an approximate, write "undated" and "yes" in the next field.
 
