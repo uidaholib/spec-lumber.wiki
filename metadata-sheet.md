@@ -11,15 +11,15 @@
  
 - **title**: REQUIRED. This is the descriptive title of the image. Typically, this information can be found in the contentdm item page, or written somewhere on the physical item itself. If this is a never-before scanned item without physical writing, create your own descriptive title by asking yourself: If you were to describe this image to someone who's never seen it, how would you describe it? (ex. "Cheerleaders at football game" is more descriptive than just "cheerleaders" or "football game." The person reading the description alone should be able to picture the image in their mind based on your description.)
 
-- **date**: REQUIRED. this is the date that the object was originally created. Format the date as month/day/year with as much information as you have. If there is no date, make your best approximation and write "yes" in the next field. If you don't feel comfortable making an approximate, write "undated" and "yes" in the next field.
+- **date**: REQUIRED. This is the date that the object was originally created. Format the date as month/day/year with as much information as you have. If there is no date, make your best approximation and write "yes" in the next field. If you don't feel comfortable making an approximation, write "undated" and "yes" in the next field.
 
-- **date is approximate**: REQUIRED. is the date in the prior field approximate?
+- **date is approximate**: REQUIRED. Is the date in the prior field approximate?
 
--**creator**: OPTIONAL. this is who (or what entity) originally created the object.
+-**creator**: OPTIONAL. This is who (or what entity) originally created the object.
  
-- **description**: OPTIONAL. this is if there's any extra information about the item that wasn't appropriate to be included in the title. (ex. the title is "Main Street, Moscow." The description might include "barber shop, national bank, and Elk's Club buildings in foreground")
+- **description**: OPTIONAL. This is if there's any extra information about the item that wasn't appropriate to be included in the title. (ex. if the title is "Main Street, Moscow" the description might include "barber shop, national bank, and Elk's Club buildings in foreground")
 
-- **subject**: REQUIRED. this is any subject terms from the [Getty Art and Architecture Thesaurus](https://www.getty.edu/research/tools/vocabularies/aat/). Use the simplest form of any subject, limiting to one word only (ex. "buildings" instead of "brick buildings"). This allows users to browse images based on their associated subjects and keywords.
+- **subject**: REQUIRED. This is any subject terms from the [Getty Art and Architecture Thesaurus](https://www.getty.edu/research/tools/vocabularies/aat/). Use the simplest form of any subject, limiting to one word only (ex. "buildings" instead of "brick buildings"). This allows users to browse images based on their associated subjects and keywords.
  
 - **location**: OPTIONAL.
 - **latitude**: OPTIONAL.
