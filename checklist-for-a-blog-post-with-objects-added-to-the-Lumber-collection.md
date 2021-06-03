@@ -90,11 +90,10 @@ If your terminal does NOT look like this, try the following:
 ### Step 13: preview your post
 1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
      * NOTE: the date field at the top must be set for the present day or before. If the date is set for the future, you won't be able to view the post in the preview.
-     * NOTE: if you receive a terminal error like this, it means there is an error in the code that is preventing it from fully parsing. The error will tell you which file, line, and column to look in, so you can narrow your search for the error. 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image8.png)
 
-Here is the terminal error it will show you:
+NOTE: if you receive a terminal error like this, it means there is an error in the code that is preventing it from fully parsing. The error will tell you which file, line, and column to look in, so you can narrow your search for the error. Here is the terminal error it will show you:
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image6.png)
 
