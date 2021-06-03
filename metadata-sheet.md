@@ -2,7 +2,7 @@
 
 - **objectid**: REQUIRED. This is an artificial identification system. It should be "lumber###" (or however many numbers there are) and it cannot duplicate an existing identification number. Best practice is to look at the last one and follow the sequence to the next number.
 
-- **filename**: REQUIRED. this should be the name of the image file uploaded to the repository. Best practice is to copy/paste the file name from the image file, into this box. **The file extension must be included (ex. jpg, pdf).**
+- **filename**: REQUIRED. This should be the name of the object file added to the repository. Best practice is to copy/paste the file name directly from the file itself, into this cell of the spreadsheet. **The file extension must be included (ex. jpg, pdf).**
      * NOTE: if your images are .tiff or anything other than .jpg, you **must** add the filename extension as .jpg in the metadata sheet because jpgs will be generated when you run the `rake generate_derivatives` command. Failing to do this can lead to broken images in the jekyll preview and live Harvester.
      * NOTE: file names cannot contain any spaces, or the `rake generate_derivatives` command will not work.
      * NOTE: file naming best practice includes only using lowercase letters, and using descriptive naming (i.e. `pg83-folder2-item5`).
