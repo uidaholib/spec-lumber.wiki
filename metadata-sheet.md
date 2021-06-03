@@ -7,7 +7,7 @@
      * NOTE: file names cannot contain any spaces, or the `rake generate_derivatives` command will not work.
      * NOTE: file naming best practice includes only using lowercase letters, and using descriptive naming (i.e. `pg83-folder2-item5`).
 
-- **source**: OPTIONAL BUT RECOMMENDED. This is the collection the image came from. Best practice is to include the collection number and brief title excluding date (i.e. `MG 48 (Pontiac Mining Company Records)` or `PG 83 (George W. Tabor Photographs)`).
+- **source**: OPTIONAL BUT RECOMMENDED. This is the collection the digital object came from. Best practice is to include the collection number and brief title excluding date (i.e. `MG 48 (Pontiac Mining Company Records)` or `PG 83 (George W. Tabor Photographs)`).
  
 - **title**: REQUIRED. this is the title of the image. Typically, this information can be found in the contentdm item page, or written on the physical item itself. If this is a never-before scanned item without physical writing, create your own title by asking yourself: If you were to describe this image to someone who's never seen it, how would you describe it? (ex. "Cheerleaders at football game.")
 
