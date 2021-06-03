@@ -15,7 +15,7 @@
 
 - **date is approximate**: REQUIRED. Is the date in the prior field approximate?
 
--**creator**: OPTIONAL. This is who (or what entity) originally created the object.
+- **creator**: OPTIONAL. This is who (or what entity) originally created the object.
  
 - **description**: OPTIONAL. This is if there's any extra information about the item that wasn't appropriate to be included in the title. (ex. if the title is "Main Street, Moscow" the description might include "barber shop, national bank, and Elk's Club buildings in foreground")
 
