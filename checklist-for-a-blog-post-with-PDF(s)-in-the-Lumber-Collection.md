@@ -68,10 +68,9 @@ If your terminal does NOT look like this, try the following:
 
 ### Step 9: create new markdown file in Visual Studio Code
 1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
+     * NOTE: the "date" field at the top of the blog post is what dictates when the post goes live on Harvester. The file name (left hand menu) includes the date, but has no effect on when the post goes live. BEST PRACTICE is to match these two dates to whenever you want the post to go live. To change the file name, right-click on the file name (left hand menu) and click "Rename."
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image3.png)
-
-     * NOTE: the "date" field at the top of the blog post is what dictates when the post goes live on Harvester. The file name (left hand menu) includes the date, but has no effect on when the post goes live. BEST PRACTICE is to match these two dates to whenever you want the post to go live. To change the file name, right-click on the file name (left hand menu) and click "Rename."
 
 ### Step 10: add frontmatter to post
 1. in Visual Studio Code, open the new post you just created. Add the top fields as applicable.
