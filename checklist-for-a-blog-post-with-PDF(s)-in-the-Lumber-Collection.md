@@ -32,8 +32,8 @@
 ### Step 3: add metadata to csv sheet
 1. add image metadata to the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet
      * NOTE: when adding PDFs to the csv sheet, make sure the "format" column is "application/pdf." If this is missing, it will break.
+     * NOTE: make sure the "filename" column lists the extension as `.pdf`. When you run the `rake generate_derivatives` command on a pdf file (see [Step 7]()), it will also generate some .jpg files (to use as the preview images). However, you only need to add the `.pdf` extension in the csv spreadsheet because when you add the `objectid` in the blog post (for example, in the `cover-image` or an include command), it will automatically pull the .jpg if necessary. 
      * NOTE: view this [metadata guide](https://github.com/uidaholib/spec-lumber/wiki/metadata-sheet) if you're unsure how to fill out spreadsheet
-     * NOTE: if your images are .tiff or anything other than .jpg, you **must** add the filename extension as .jpg in the metadata sheet because jpgs will be generated when you run the `rake generate_derivatives` command. Failing to do this can lead to broken images in the jekyll preview and live Harvester.
      * NOTE: file names cannot contain any spaces, or the `rake generate_derivatives` command will not work.
      * NOTE: file naming best practice includes only using lowercase letters, and using descriptive naming (i.e. `pg83-folder2-item5`).
 
