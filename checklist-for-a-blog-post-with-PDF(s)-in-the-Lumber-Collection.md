@@ -1,4 +1,4 @@
-### checklist for a blog post with objects added to the Lumber collection
+### checklist for a blog post with PDF(s) added to the Lumber collection
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
 * [add digital objects to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-2-add-digital-objects-to-github-repository)
 * [add metadata to csv sheet](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-3-add-metadata-to-csv-sheet)
