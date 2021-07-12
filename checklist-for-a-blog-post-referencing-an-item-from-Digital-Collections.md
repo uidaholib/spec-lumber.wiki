@@ -25,22 +25,6 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image14.png)
 
-### Step 2: add digital objects to GitHub repository
-1. open Windows File Explorer
-2. add PDF files to `Documents/GitHub/spec-lumber/objects/archives` folder
-
-### Step 3: add metadata to csv sheet
-1. add image metadata to the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet
-     * NOTE: when adding PDFs to the csv sheet, make sure the "format" column is "application/pdf." If this is missing, it will break.
-     * NOTE: make sure the "filename" column lists the extension as `.pdf`. When you run the `rake generate_derivatives` command on a pdf file (see [Step 7](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-15-push-your-changes)), it will also generate some .jpg files (to use as the preview images). However, you only need to add the .pdf extension in the csv spreadsheet because when you add the objectid in the blog post (for example, in the cover-image or an include command), it will automatically pull the .jpg if necessary. 
-     * NOTE: view this [metadata guide](https://github.com/uidaholib/spec-lumber/wiki/metadata-sheet) if you're unsure how to fill out spreadsheet
-     * NOTE: file names cannot contain any spaces, or the `rake generate_derivatives` command will not work.
-     * NOTE: file naming best practice includes only using lowercase letters, and using descriptive naming (i.e. `pg83-folder2-item5`).
-
-### Step 4: add csv sheet to GitHub repository
-1. open the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet and go to `File/Download/comma-separated values (.csv)` to download the Google sheet as a csv
-2. open Windows File Explorer and navigate to `Documents/GitHub/spec-lumber/_data` and replace the existing `lumber.csv` with the csv you just downloaded from Google sheets
-
 ### Step 5: open Visual Studio Code
 1. open GitHub Desktop and click "Open in Visual Studio Code." This will open the spec-lumber repository in Visual Studio Code
 
@@ -55,16 +39,6 @@
 If your terminal does NOT look like this, try the following:
 * make sure you're viewing the "Terminal tab" (view tabs at top left of screenshot)
 * make sure your terminal is using Bash. You can view different terminal types where it says "1: bash" in the screenshot and use the drop down menu to select the correct terminal.
-
-### Step 7: generate derivatives of digital objects
-1. in Visual Studio Code, type `rake generate_derivatives` into the terminal and hit Enter. This should create derivatives of the digital object(s) you put into the `Documents/GitHub/spec-lumber/objects/archives` folder.
-
-### Step 8: move derivatives to S: Drive
-1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO `Shared (S:) drive/Webpages/Library/spec/harvester/objects`
-     * NOTE: when running the `rake generate_derivatives` command on a .pdf file, it will also generate .jpg files. That's okay - just be sure to transfer the contents of an entire folder to its corresponding folder. 
-     * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Use the color code: 
-
-![](https://harvester.lib.uidaho.edu/assets/img/image5.png)
 
 ### Step 9: create new markdown file in Visual Studio Code
 1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
