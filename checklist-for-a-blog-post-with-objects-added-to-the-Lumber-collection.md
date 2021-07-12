@@ -83,7 +83,8 @@ If your terminal does NOT look like this, try the following:
      * NOTE: check out [Including Images in a Post](https://github.com/uidaholib/spec-lumber/wiki/Including-Images-in-a-Post) for all image include options
 
 ### Step 12 (optional): include images side-by-side
-1. to include images side-by-side, you can format the include command like this: `{% include feature/image.html objectid=“lumber###;lumber###;lumber###” %}`
+1. to include images side-by-side, you can format the include command like this: 
+`{% include feature/image.html objectid=“lumber###;lumber###;lumber###” %}`
 
 ### Step 13: preview your post
 1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
