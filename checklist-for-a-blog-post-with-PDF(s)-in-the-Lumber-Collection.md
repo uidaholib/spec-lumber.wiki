@@ -1,4 +1,4 @@
-THIS IS STILL UNDER REVIEW. PLEASE CONTACT MICHELLE FOR MORE INFORMATION. 
+# **THIS IS STILL UNDER REVIEW. PLEASE CONTACT MICHELLE FOR MORE INFORMATION.** 
 
 ### checklist for a blog post with objects added to the Lumber collection
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
