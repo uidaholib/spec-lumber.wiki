@@ -61,6 +61,7 @@ If your terminal does NOT look like this, try the following:
 
 ### Step 8: move derivatives to S: Drive
 1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO `Shared (S:) drive/Webpages/Library/spec/harvester/objects`
+     * NOTE: when running the `rake generate_derivatives` command on a .pdf file, it will also generate .jpg files. That's okay - just be sure to transfer the contents of an entire folder to its corresponding folder. 
      * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Use the color code: 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image5.png)
