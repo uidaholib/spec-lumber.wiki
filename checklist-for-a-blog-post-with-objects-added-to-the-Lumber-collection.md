@@ -77,13 +77,15 @@ If your terminal does NOT look like this, try the following:
 ![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
 
 ### Step 11: add digital objects to post
-1. to add pdfs to the cover-image, just paste the objectid like you normally would. It will automatically pull the jpg (which was generated in the `rake generate_derivatives` command) for the cover image and previews, etc.
-2. to add pdfs to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
-     `{% include feature/item-pdf-embed.html objectid=“lumber###” %}`
+1. to add images to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
+     `{% include feature/image.html objectid=“lumber###” %}`
 
-     * NOTE: check out [Including PDF Actions](https://github.com/uidaholib/spec-lumber/wiki/Including-PDF-Actions,-i.e.-when-to-use-the-'singleitem'-link-and-when-not-to) for all pdf include options and best practices
+     * NOTE: check out [Including Images in a Post](https://github.com/uidaholib/spec-lumber/wiki/Including-Images-in-a-Post) for all image include options
 
-### Step 12: preview your post
+### Step 12 (optional): include images side-by-side
+1. to include images side-by-side, you can format the include command like this: `{% include feature/image.html objectid=“lumber###;lumber###;lumber###” %}`
+
+### Step 13: preview your post
 1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
      * NOTE: the date field at the top must be set for the present day or before. If the date is set for the future, you won't be able to view the post in the preview.
 
@@ -97,7 +99,7 @@ Here is the error (should be `["category"]` with a closing bracket.
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image10.png)
 
-### Step 13: stage your changes
+### Step 14: stage your changes
 1. Go to the Source Control view in Visual Studio Code
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image4.png)
@@ -106,12 +108,12 @@ Here is the error (should be `["category"]` with a closing bracket.
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image12.png)
 
-### Step 14: commit your changes
+### Step 15: commit your changes
 1. once your changes are staged, add a descriptive message about what your changes are. Then click on the "checkmark" to commit your changes to your local GitHub repository on your local machine
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image11.png)
 
-### Step 15: push your changes
+### Step 16: push your changes
 1. open GitHub Desktop. You should see your descriptive message on the bottom left. If you've committed changes by accident, you can undo your commit here. If you want to push your commit, click on "Push Origin" at the top. This will push your commits to the cloud GitHub Repo, and will make your changes live on the Harvester website in approx. 5-10 minutes, or whenever the post is scheduled. 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image2.png)
