@@ -81,7 +81,8 @@ If your terminal does NOT look like this, try the following:
 ![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
 
 ### Step 11: add digital objects to post
-1. to add pdfs to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
+1. to add pdfs to the cover-image, just paste the objectid like you normally would. It will automatically pull the jpg (which was generated in the `rake generate_derivatives` command) for the cover image and previews, etc.
+2. to add pdfs to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
      `{% include feature/item-pdf-embed.html objectid=“lumber###” %}`
 
      * NOTE: check out [Including PDF Actions](https://github.com/uidaholib/spec-lumber/wiki/Including-PDF-Actions,-i.e.-when-to-use-the-'singleitem'-link-and-when-not-to) for all pdf include options and best practices
