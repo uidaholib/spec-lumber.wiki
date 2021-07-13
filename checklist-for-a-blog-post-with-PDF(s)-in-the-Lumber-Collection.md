@@ -95,7 +95,7 @@ NOTE: if you receive a terminal error like this, it means there is an error in t
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image6.png)
 
-Here is the error (should be `["category"]` with a closing bracket.
+Here is the error (should be `["category"]` with a closing bracket).
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image10.png)
 
