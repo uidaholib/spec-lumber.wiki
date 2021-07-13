@@ -1,15 +1,15 @@
 # **THIS PAGE IS STILL UNDER CONSTRUCTION. THESE INSTRUCTIONS MAY NOT BE ACCURATE.**
 
 ### checklist for a blog post with PDF(s) added to the Lumber collection
-* [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
-* [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-9-create-new-markdown-file-in-visual-studio-code)
-* [add frontmatter to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-10-add-frontmatter-to-post)
-* [add digital objects to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-11-add-digital-objects-to-post)
-* [preview your post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-12-preview-your-post)
+* [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
+* [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-4-create-new-markdown-file-in-visual-studio-code)
+* [add frontmatter to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-5-add-frontmatter-to-post)
+* [add digital objects to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-6-add-digital-objects-to-post)
+* [preview your post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-7-preview-your-post)
 * push changes (this is a 3-step process)
-     * [stage](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-13-stage-your-changes)
-     * [commit](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-14-commit-your-changes)
-     * [push](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection#step-15-push-your-changes)
+     * [stage](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-8-stage-your-changes)
+     * [commit](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-9-commit-your-changes)
+     * [push](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-10-push-your-changes)
 
 ***
 
