@@ -20,12 +20,12 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image14.png)
 
-### Step 5: open Visual Studio Code
+### Step 2: open Visual Studio Code
 1. open GitHub Desktop and click "Open in Visual Studio Code." This will open the spec-lumber repository in Visual Studio Code
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image7.png)
 
-### Step 6: open terminal
+### Step 3: open terminal
 1. in Visual Studio Code, click on "Terminal" and "New Terminal" in the top menu
      * NOTE: make sure the terminal is set to "bash." The terminal should look similar to this: 
 
@@ -35,13 +35,13 @@ If your terminal does NOT look like this, try the following:
 * make sure you're viewing the "Terminal tab" (view tabs at top left of screenshot)
 * make sure your terminal is using Bash. You can view different terminal types where it says "1: bash" in the screenshot and use the drop down menu to select the correct terminal.
 
-### Step 9: create new markdown file in Visual Studio Code
+### Step 4: create new markdown file in Visual Studio Code
 1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
      * NOTE: the "date" field at the top of the blog post is what dictates when the post goes live on Harvester. The file name (left hand menu) includes the date, but has no effect on when the post goes live. BEST PRACTICE is to match these two dates to whenever you want the post to go live. To change the file name, right-click on the file name (left hand menu) and click "Rename."
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image3.png)
 
-### Step 10: add frontmatter to post
+### Step 5: add frontmatter to post
 1. in Visual Studio Code, open the new post you just created. Add the top fields as applicable.
      * NOTE: referencing an existing digital collection for the cover-image may require extra fields. See if your collection is in the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. If not, reach out to Devin or Michelle.
      * NOTE: check out [Creating a Series and Adding a Post to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series) if your post is part of a series
@@ -49,7 +49,7 @@ If your terminal does NOT look like this, try the following:
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
 
-### Step 11: add digital objects to post
+### Step 6: add digital objects to post
 1. See if your collection is in the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet
 2. there are three different types of includes for referencing an existing digital collection, depending on the factors listed in the spreadsheet above. Here are the three options:
      - `{% include feature/digital-image.html collection="path" objectid=“objectid” %}`
@@ -65,7 +65,7 @@ It's also possible that the data included isn't up to date with the data from th
 This command is also based on collections that have items in CONTENTdm. If you're trying to include items from a standalone collection (like 1918flu), you'll need to treat the item like an [external object]. 
 
 
-### Step 12: preview your post
+### Step 7: preview your post
 1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
      * NOTE: the date field at the top must be set for the present day or before. If the date is set for the future, you won't be able to view the post in the preview.
 
@@ -79,7 +79,7 @@ Here is the error (should be `["category"]` with a closing bracket.
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image10.png)
 
-### Step 13: stage your changes
+### Step 8: stage your changes
 1. Go to the Source Control view in Visual Studio Code
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image4.png)
@@ -88,12 +88,12 @@ Here is the error (should be `["category"]` with a closing bracket.
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image12.png)
 
-### Step 14: commit your changes
+### Step 9: commit your changes
 1. once your changes are staged, add a descriptive message about what your changes are. Then click on the "checkmark" to commit your changes to your local GitHub repository on your local machine
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image11.png)
 
-### Step 15: push your changes
+### Step 10: push your changes
 1. open GitHub Desktop. You should see your descriptive message on the bottom left. If you've committed changes by accident, you can undo your commit here. If you want to push your commit, click on "Push Origin" at the top. This will push your commits to the cloud GitHub Repo, and will make your changes live on the Harvester website in approx. 5-10 minutes, or whenever the post is scheduled. 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image2.png)
