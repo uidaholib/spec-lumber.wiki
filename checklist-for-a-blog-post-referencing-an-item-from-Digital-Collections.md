@@ -50,11 +50,12 @@ If your terminal does NOT look like this, try the following:
 ![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
 
 ### Step 11: add digital objects to post
-1. to add pdfs to the cover-image, just paste the objectid like you normally would. It will automatically pull the jpg (which was generated in the `rake generate_derivatives` command) for the cover image and previews, etc.
-2. to add pdfs to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
-     `{% include feature/item-pdf-embed.html objectid=“lumber###” %}`
+1. See if your collection is in the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet
+2. there are three different types of includes for referencing an existing digital collection, depending on the factors listed in the spreadsheet above. Here are the three options:
+     - `{% include feature/digital-image.html collection="path" objectid=“objectid” %}`
+     - `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
+     - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}`
 
-     * NOTE: check out [Including PDF Actions](https://github.com/uidaholib/spec-lumber/wiki/Including-PDF-Actions,-i.e.-when-to-use-the-'singleitem'-link-and-when-not-to) for all pdf include options and best practices
 
 ### Step 12: preview your post
 1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
