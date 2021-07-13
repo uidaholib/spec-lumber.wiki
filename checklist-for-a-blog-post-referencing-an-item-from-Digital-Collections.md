@@ -55,7 +55,8 @@ If your terminal does NOT look like this, try the following:
      - `{% include feature/digital-image.html collection="path" objectid=“objectid” %}`
      - `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
      - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}` If neither of the first two options work in the preview, this option is a fail-safe. This option will always work. 
-     - NOTE: What's the reason behind these complicated include commands? Sometimes the url path for a CollectionBuilder collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add the cdm-collection variable. That's why it's important to check the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. 
+
+What's the reason behind these complicated include commands? Sometimes the url path for a CollectionBuilder collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add the cdm-collection variable. That's why it's important to check the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. 
 
 The `{% include feature/digital-image.html %} command is iterating over JSON files that can be found in the **_data/digcoll/** folder. This data may not be totally current, or it may not be set up to serve your needs. It's possible the collection itself may need updating (check the branch and see when it was last updated, and if it needs to be updated, go ahead and merge the master and then let Olivia and Evan know). 
 
