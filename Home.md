@@ -7,7 +7,7 @@ This wiki should answer questions regarding the style and coding practices requi
 - [Blog post with Image/Objects in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection)
 - [Blog post with PDF(s)in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection)
 - [Blog post referencing an item from Digital Collections](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections)
-- [Blog post referencing an external digital object]
+- [Blog post referencing an external digital object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object)
 
 
 ### Preparing Items for the Collection
