@@ -48,7 +48,7 @@ If your terminal does NOT look like this, try the following:
      * NOTE: check out [Creating a Series and Adding a Post to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series) if your post is part of a series
      * NOTE: tags and categories must be formatted as follows, or it will break:
 
-![](https://harvester.lib.uidaho.edu/assets/img/image13.png)
+![](https://harvester.lib.uidaho.edu/assets/img/image15.png)
 
 ### Step 6: add digital objects to post
 1. See if your collection is in the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet
