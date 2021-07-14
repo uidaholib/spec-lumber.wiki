@@ -63,7 +63,7 @@ The `{% include feature/digital-image.html %} command is iterating over JSON fil
 
 It's also possible that the data included isn't up to date with the data from the collection. In this case, you'll need to download the json file for the collection from [our data lake page](https://www.lib.uidaho.edu/digital/data/), rename it with the url path of the collection, and update the repository. 
 
-This command is also based on collections that have items in CONTENTdm. If you're trying to include items from a standalone collection (like 1918flu), you'll need to treat the item like an [external object]. 
+This command is also based on collections that have items in CONTENTdm. If you're trying to include items from a standalone collection (like 1918flu), you'll need to treat the item like an [external object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object). 
 
 
 ### Step 7: preview your post
