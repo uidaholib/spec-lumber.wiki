@@ -49,7 +49,7 @@ If your terminal does NOT look like this, try the following:
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image15.jpg)
 
-### Step 6: add digital objects to post
+### Step 6: add external digital objects to post
 1. use the following include for an external digital object:
      - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}` 
 
