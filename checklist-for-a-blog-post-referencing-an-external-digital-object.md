@@ -9,7 +9,7 @@
 * push changes (this is a 3-step process)
      * [stage](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object#step-8-stage-your-changes)
      * [commit](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object#step-9-commit-your-changes)
-     * [push](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-10-push-your-changes)
+     * [push](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object#step-10-push-your-changes)
 
 ***
 
