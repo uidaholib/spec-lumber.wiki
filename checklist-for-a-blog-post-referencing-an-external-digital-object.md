@@ -1,5 +1,3 @@
-# **THIS PAGE IS STILL UNDER CONSTRUCTION. THESE INSTRUCTIONS MAY NOT BE ACCURATE.**
-
 ### checklist for a blog post referencing items from Digital Collections
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
 * [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object#step-4-create-new-markdown-file-in-visual-studio-code)
