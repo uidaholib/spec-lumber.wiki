@@ -45,7 +45,7 @@ If your terminal does NOT look like this, try the following:
      * NOTE: check out [Creating a Series and Adding a Post to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series) if your post is part of a series
      * NOTE: tags and categories must be formatted as follows, or it will break:
 
-![](https://harvester.lib.uidaho.edu/assets/img/image15.jpg)
+![](https://harvester.lib.uidaho.edu/assets/img/image15.JPG)
 
 ### Step 6: add external digital objects to post
 1. use the following include for an external digital object:
