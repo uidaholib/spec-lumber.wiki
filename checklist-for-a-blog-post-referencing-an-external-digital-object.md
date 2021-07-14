@@ -51,7 +51,7 @@ If your terminal does NOT look like this, try the following:
 
 ### Step 6: add digital objects to post
 1. use the following include for an external digital object:
-     - `{% include feature/image.html objectid="link to [object](https://digital.lib.uidaho.edu/digital/api/singleitem/image/expforsav/387/default.jpg)" link="link to [page](https://digital.lib.uidaho.edu/digital/collection/expforsav/id/387)" caption="caption" %}` 
+     - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}` 
 
 What's the reason behind these complicated include commands? Sometimes the url path for a CollectionBuilder collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add the cdm-collection variable. That's why it's important to check the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. 
 
