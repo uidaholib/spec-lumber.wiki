@@ -2,7 +2,7 @@
 
 ### checklist for a blog post referencing items from Digital Collections
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
-* [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-4-create-new-markdown-file-in-visual-studio-code)
+* [create new markdown file in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object#step-2-open-visual-studio-code)
 * [add frontmatter to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-5-add-frontmatter-to-post)
 * [add digital objects to post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-6-add-digital-objects-to-post)
 * [preview your post](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections#step-7-preview-your-post)
