@@ -42,9 +42,9 @@ If your terminal does NOT look like this, try the following:
 ### Step 5: add frontmatter to post
 1. in Visual Studio Code, open the new post you just created. Add the top fields as applicable.
      * NOTE: referencing an existing digital collection for the `cover-image` may require extra fields. See if your collection is in the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. Here are the options:
-          * `cover-image`
-          * `cover-image-cdm-collection`, `cover-image-collection`, `cover-image`
           * `cover-image-collection`, `cover-image`
+          * `cover-image-cdm-collection`, `cover-image-collection`, `cover-image`
+          * `cover-image: [insert link to object]`
      * NOTE: check out [Creating a Series and Adding a Post to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series) if your post is part of a series
      * NOTE: tags and categories must be formatted as follows, or it will break:
 
