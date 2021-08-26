@@ -9,9 +9,9 @@
 
 ### Step 2: add metadata to csv sheet
 1. add metadata to the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet
+     * NOTE: leave the "filename" field blank because you're not actually adding the raw video file to the collection, you're just linking to the YouTube video
      * NOTE: "type" should be `Image;MovingImage`
      * NOTE: "format" should be `video/mp4`
-     * NOTE: leave the "filename" field blank because you're not actually adding the raw video file to the collection, you're just linking to the YouTube video
      * NOTE: in the "youtubeid" field, add the YouTube identification number. To find this, go to the YouTube page, look at the URL address, and look for the string of numbers and letters at the end:
 
 ![](https://harvester.lib.uidaho.edu/assets/img/youtubeid.JPG)
