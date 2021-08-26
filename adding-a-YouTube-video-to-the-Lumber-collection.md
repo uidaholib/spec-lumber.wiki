@@ -1,6 +1,6 @@
 ### adding a YouTube video to the Lumber collection
 
-* [add video to YouTube]()
+* [add video to YouTube](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-1-add-video-to-youtube)
 * [add metadata to csv sheet]()
 
 ***
