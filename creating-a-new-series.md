@@ -1,7 +1,7 @@
 ### checklist for creating a new series
 
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-series#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
-* [open Visual Studio Code]()
+* [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-series#step-2-open-visual-studio-code)
 * [create new markdown file]()
 
 ***
