@@ -1,7 +1,19 @@
 ### checklist for creating a new series
 
-* create new markdown file
+* [fetch origin from spec-lumber repository in GitHub Desktop]()
+* [open Visual Studio Code]()
+* [create new markdown file]()
 
 ***
 
-### Step 1: create new markdown file
+### Step 1: fetch origin from spec-lumber repository in GitHub Desktop
+1. Open GitHub Desktop
+2. Set "Current Repository" to "spec-lumber"
+3. click "fetch origin"
+
+![](https://harvester.lib.uidaho.edu/assets/img/image14.png)
+
+### Step 2: open Visual Studio Code
+1. open GitHub Desktop and click "Open in Visual Studio Code." This will open the spec-lumber repository in Visual Studio Code
+
+![](https://harvester.lib.uidaho.edu/assets/img/image7.png)
