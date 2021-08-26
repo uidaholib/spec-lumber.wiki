@@ -6,6 +6,12 @@
 ***
 
 ### Step 1: add video to YouTube
+1. login to your YouTube account
+2. find where you can upload a video
+
+![](https://harvester.lib.uidaho.edu/assets/img/youtubecreate1.JPG)
+
+3. upload the video
 
 ### Step 2: add metadata to csv sheet
 1. add metadata to the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet
