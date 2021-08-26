@@ -17,3 +17,8 @@
 1. open GitHub Desktop and click "Open in Visual Studio Code." This will open the spec-lumber repository in Visual Studio Code
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image7.png)
+
+### Step 3: create new markdown file
+1. navigate to the "_series" in the Visual Studio Code left-hand menu
+
+![](https://harvester.lib.uidaho.edu/assets/img/series1.JPG)
