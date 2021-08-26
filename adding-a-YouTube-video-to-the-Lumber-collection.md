@@ -2,6 +2,10 @@
 
 * [add video to YouTube](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-1-add-video-to-youtube)
 * [add metadata to csv sheet](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-2-add-metadata-to-csv-sheet)
+* push changes (this is a 3-step process)
+     * [stage]()
+     * [commit]()
+     * [push]()
 
 ***
 
@@ -23,3 +27,7 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/youtubeid.JPG)
 
 ![](https://harvester.lib.uidaho.edu/assets/img/youtubeidcsv.JPG)
+
+### Step 3: preview your changes
+1. when you've finished adding your YouTube video metadata to the Lumber metadata csv, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
+### Step 4: 
