@@ -18,7 +18,7 @@
      * NOTE: leave the "filename" field blank because you're not actually adding the raw video file to the collection, you're just linking to the YouTube video
      * NOTE: "type" should be `Image;MovingImage`
      * NOTE: "format" should be `video/mp4`
-     * NOTE: in the "youtubeid" field, add the YouTube identification number. To find this, go to the YouTube page, look at the URL address, and look for the string of numbers and letters at the end:
+     * NOTE: in the "youtubeid" field, add the YouTube identification number, NOT the full URL. To find this, go to the YouTube page, look at the URL address, and look for the string of numbers and letters at the end:
 
 ![](https://harvester.lib.uidaho.edu/assets/img/youtubeid.JPG)
 
