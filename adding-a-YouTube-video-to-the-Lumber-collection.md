@@ -17,5 +17,3 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/youtubeid.JPG)
 
 ![](https://harvester.lib.uidaho.edu/assets/img/youtubeidcsv.JPG)
-
-![](https://harvester.lib.uidaho.edu/assets/img/image10.png)
