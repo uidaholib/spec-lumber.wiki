@@ -5,7 +5,7 @@
 * [add csv sheet to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-3-add-csv-sheet-to-github-repository)
 * [preview your changes](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-4-preview-your-changes)
 * push changes (this is a 3-step process)
-     * [stage]()
+     * [stage](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-5-stage-your-changes)
      * [commit]()
      * [push]()
 
