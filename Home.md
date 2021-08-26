@@ -9,6 +9,8 @@ This wiki should answer questions regarding the style and coding practices requi
 - [Blog post referencing an item from Digital Collections](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections)
 - [Blog post referencing an external digital object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object)
 
+- [Adding a YouTube video to the Lumber collection](https://github.com/uidaholib/spec-lumber/wiki/Adding-a-YouTube-video-to-the-Lumber-collection)
+
 
 ### Preparing Items for the Collection
 
