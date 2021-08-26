@@ -7,7 +7,7 @@
 * push changes (this is a 3-step process)
      * [stage](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-5-stage-your-changes)
      * [commit](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-6-commit-your-changes)
-     * [push]()
+     * [push](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-7-push-your-changes)
 
 ***
 
