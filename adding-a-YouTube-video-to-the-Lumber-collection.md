@@ -2,6 +2,8 @@
 
 * [add video to YouTube](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-1-add-video-to-youtube)
 * [add metadata to csv sheet](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-2-add-metadata-to-csv-sheet)
+* [add csv sheet to GitHub repository]()
+* [preview your changes]()
 * push changes (this is a 3-step process)
      * [stage]()
      * [commit]()
@@ -28,6 +30,27 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/youtubeidcsv.JPG)
 
-### Step 3: preview your changes
+### Step 3: add csv sheet to GitHub repository
+1. open the [Lumber metadata csv](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing) Google sheet and go to `File/Download/comma-separated values (.csv)` to download the Google sheet as a csv
+2. open Windows File Explorer and navigate to `Documents/GitHub/spec-lumber/_data` and replace the existing `lumber.csv` with the csv you just downloaded from Google sheets
+
+### Step 4: preview your changes
 1. when you've finished adding your YouTube video metadata to the Lumber metadata csv, you can preview the post by typing `bundle exec jekyll s -i` into the terminal
-### Step 4: 
+2. search for your video
+
+### Step 5: stage your changes
+1. Go to the Source Control view in Visual Studio Code
+
+![](https://harvester.lib.uidaho.edu/assets/img/image4.png)
+
+2. click on the "+" (plus) symbol to stage your changes
+
+![](https://harvester.lib.uidaho.edu/assets/img/image12.png)
+
+### Step 6: commit your changes
+1. once your changes are staged, add a descriptive message about what your changes are. Then click on the "checkmark" to commit your changes to your local GitHub repository on your local machine
+
+### Step 7: push your changes
+1. open GitHub Desktop. You should see your descriptive message on the bottom left. If you've committed changes by accident, you can undo your commit here. If you want to push your commit, click on "Push Origin" at the top. This will push your commits to the cloud GitHub Repo, and will make your changes live on the Harvester website in approx. 5-10 minutes.
+
+![](https://harvester.lib.uidaho.edu/assets/img/image2.png)
