@@ -26,3 +26,16 @@
 2. open the "_series" folder
 
 ![](https://harvester.lib.uidaho.edu/assets/img/series2.JPG)
+
+3. right-click on a current markdown file in the "_series" folder and click on "copy"
+
+![](https://harvester.lib.uidaho.edu/assets/img/series3.JPG)
+
+4. hit `CTRL + V` on your keyboard. A copy of that file should appear in the "_series" folder
+
+![](https://harvester.lib.uidaho.edu/assets/img/series4.JPG)
+
+5. right-click on the copy file and select "rename" rename the file to the title of the series
+6. edit the information in the file
+
+![](https://harvester.lib.uidaho.edu/assets/img/series5.JPG)
