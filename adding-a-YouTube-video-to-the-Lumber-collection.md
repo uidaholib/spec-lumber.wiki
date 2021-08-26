@@ -3,7 +3,7 @@
 * [add video to YouTube](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-1-add-video-to-youtube)
 * [add metadata to csv sheet](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-2-add-metadata-to-csv-sheet)
 * [add csv sheet to GitHub repository](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-3-add-csv-sheet-to-github-repository)
-* [preview your changes]()
+* [preview your changes](https://github.com/uidaholib/spec-lumber/wiki/adding-a-YouTube-video-to-the-Lumber-collection#step-4-preview-your-changes)
 * push changes (this is a 3-step process)
      * [stage]()
      * [commit]()
