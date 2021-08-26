@@ -19,6 +19,10 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/image7.png)
 
 ### Step 3: create new markdown file
-1. navigate to the "_series" in the left-hand menu of Visual Studio Code
+1. navigate to the "_series" folder in the left-hand menu of Visual Studio Code
 
 ![](https://harvester.lib.uidaho.edu/assets/img/series1.JPG)
+
+2. open the "_series" folder
+
+![](https://harvester.lib.uidaho.edu/assets/img/series2.JPG)
