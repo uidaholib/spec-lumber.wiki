@@ -20,3 +20,4 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki2.JPG)
 
 It will take you to a new screen to create a new page in an editor. This editor uses Markdown language. See this [Basic Syntax](https://www.markdownguide.org/basic-syntax/) guide for a refresher.
+     * NOTE: a hack to format new instructions the same way as old instruction is to navigate to another page that's already written and hit "Edit" to see the Markdown syntax used to create that page. However, you must be cautious to not accidentally edit that page while it's open...
