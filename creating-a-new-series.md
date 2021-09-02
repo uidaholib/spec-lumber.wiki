@@ -35,7 +35,7 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/series4.JPG)
 
-5. right-click on the copy file and select "rename" rename the file to the title of the series
+5. right-click on the copy file and select "rename" and rename the file to the title of the series
 6. edit the information in the file
 
 ![](https://harvester.lib.uidaho.edu/assets/img/series5.JPG)
