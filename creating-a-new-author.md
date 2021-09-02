@@ -2,7 +2,7 @@
 
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
 * [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author#step-2-open-visual-studio-code)
-* [create new markdown file]
+* [create new markdown file](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author#step-3-create-new-markdown-file)
 
 ***
 
