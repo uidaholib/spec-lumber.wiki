@@ -4,13 +4,14 @@ This wiki should answer questions regarding the style and coding practices requi
 
 
 ### Checklists and Instructions
-- [Blog post with Image/Objects in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection)
-- [Blog post with PDF(s)in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection)
-- [Blog post referencing an item from Digital Collections](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections)
-- [Blog post referencing an external digital object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object)
+- [blog post with Image/Objects in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection)
+- [blog post with PDF(s)in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection)
+- [blog post referencing an item from Digital Collections](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections)
+- [blog post referencing an external digital object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object)
 
-- [Adding a YouTube video to the Lumber collection](https://github.com/uidaholib/spec-lumber/wiki/Adding-a-YouTube-video-to-the-Lumber-collection)
-- [Creating a new series](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-series)
+- [adding a YouTube video to the Lumber collection](https://github.com/uidaholib/spec-lumber/wiki/Adding-a-YouTube-video-to-the-Lumber-collection)
+- [creating a new series](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-series)
+- [creating a new author](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author)
 
 ### Style Guide
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
