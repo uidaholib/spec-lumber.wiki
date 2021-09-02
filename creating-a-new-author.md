@@ -21,6 +21,8 @@
 ### Step 3: create new markdown file
 1. navigate to the "_writers" folder in the left-hand menu of Visual Studio Code
 
+![](https://harvester.lib.uidaho.edu/assets/img/author1.JPG)
+
 2. open the "_writers" folder
 
 3. right-click on a current markdown file in the "_writers" folder and click on "copy"
