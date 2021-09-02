@@ -38,4 +38,5 @@ To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual S
 ![](https://harvester.lib.uidaho.edu/assets/img/image7.png)
 
 3. open Windows File Explorer and navigate to `Documents/GitHub/spec-lumber/assets/img`. This is where you'll add all your screenshots!
-     * NOTE: remember that since this folder is a local copy of the GitHub repository, you'll need to stage, commit, and push your changes (which is adding new digital objects) at the end. 
+     * NOTE: remember that since this folder is a local copy of the GitHub repository, you'll need to stage, commit, and push your changes (which is adding new digital objects) at the end
+
