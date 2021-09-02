@@ -21,3 +21,18 @@
 
 It will take you to a new screen to create a new page in an editor. This editor uses Markdown language. See this [Basic Syntax](https://www.markdownguide.org/basic-syntax/) guide for a refresher.
      * NOTE: a hack to format new instructions the same way as old instruction is to navigate to another page that's already written and hit "Edit" to see the Markdown syntax used to create that page. However, you must be cautious to not accidentally edit that page while it's open...
+
+### Step 3: adding screenshots
+To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual Studio Code.
+
+1. fetch origin from spec-lumber repository in GitHub Desktop
+     * Open GitHub Desktop
+     * Set "Current Repository" to "spec-lumber"
+     * click "fetch origin"
+
+![](https://harvester.lib.uidaho.edu/assets/img/image14.png)
+
+2. open Visual Studio Code
+     * open GitHub Desktop and click "Open in Visual Studio Code." This will open the spec-lumber repository in Visual Studio Code
+
+![](https://harvester.lib.uidaho.edu/assets/img/image7.png)
