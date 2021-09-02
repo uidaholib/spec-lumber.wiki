@@ -1,6 +1,6 @@
 ### checklist for creating a new author
 
-* [fetch origin from spec-lumber repository in GitHub Desktop]
+* [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
 * [open Visual Studio Code]
 * [create new markdown file]
 
