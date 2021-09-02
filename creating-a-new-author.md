@@ -3,6 +3,7 @@
 * [fetch origin from spec-lumber repository in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author#step-1-fetch-origin-from-spec-lumber-repository-in-github-desktop)
 * [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author#step-2-open-visual-studio-code)
 * [create new markdown file](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author#step-3-create-new-markdown-file)
+* [update About page]
 
 ***
 
@@ -42,3 +43,8 @@
 6. edit the information in the file
 
 ![](https://harvester.lib.uidaho.edu/assets/img/author6.JPG)
+
+### Step 4: update About page
+1. navigate to the "pages" folder in the left-hand menu of Visual Studio Code
+
+![](https://harvester.lib.uidaho.edu/assets/img/author7.JPG)
