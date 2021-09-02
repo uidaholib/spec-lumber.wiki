@@ -15,6 +15,7 @@ This wiki should answer questions regarding the style and coding practices requi
 - [creating a new series](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-series)
 - [creating a new author](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author)
 - [creating Wiki instructions]
+- [sending the Harvester newsletter]
 
 ### Style Guide
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
