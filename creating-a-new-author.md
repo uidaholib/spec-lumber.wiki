@@ -33,6 +33,8 @@
 
 4. hit `CTRL + V` on your keyboard. A copy of that file should appear in the "_writers" folder
 
+![](https://harvester.lib.uidaho.edu/assets/img/author4.JPG)
+
 5. right-click on the copy file and select "rename" and rename the file to the name of the author
 
 6. edit the information in the file
