@@ -45,6 +45,10 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/author6.JPG)
 
 ### Step 4: update About page
-1. navigate to the "pages" folder in the left-hand menu of Visual Studio Code
+1. navigate to the "pages" folder in the left-hand menu of Visual Studio Code and open the folder
 
 ![](https://harvester.lib.uidaho.edu/assets/img/author7.JPG)
+
+2. navigate to the "About.md" file in the "pages" folder
+
+![](https://harvester.lib.uidaho.edu/assets/img/author8.JPG)
