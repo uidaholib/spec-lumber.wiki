@@ -39,6 +39,6 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/author5.JPG)
 
-![](https://harvester.lib.uidaho.edu/assets/img/author6.JPG)
-
 6. edit the information in the file
+
+![](https://harvester.lib.uidaho.edu/assets/img/author6.JPG)
