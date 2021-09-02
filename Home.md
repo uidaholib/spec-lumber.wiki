@@ -3,11 +3,13 @@
 This wiki should answer questions regarding the style and coding practices required for contributing to the University of Idaho Library's Harvester Blog.
 
 
-### Checklists and Instructions
+### Checklists and Instructions for Creating a Blog Post
 - [blog post with Image/Objects in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection)
 - [blog post with PDF(s)in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection)
 - [blog post referencing an item from Digital Collections](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections)
 - [blog post referencing an external digital object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object)
+
+### Other Checklists and Instructions
 
 - [adding a YouTube video to the Lumber collection](https://github.com/uidaholib/spec-lumber/wiki/Adding-a-YouTube-video-to-the-Lumber-collection)
 - [creating a new series](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-series)
