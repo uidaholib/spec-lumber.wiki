@@ -37,4 +37,6 @@
 
 5. right-click on the copy file and select "rename" and rename the file to the name of the author
 
+![](https://harvester.lib.uidaho.edu/assets/img/author5.JPG)
+
 6. edit the information in the file
