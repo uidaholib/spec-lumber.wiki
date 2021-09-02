@@ -10,6 +10,13 @@
      * NOTE: the repository path is https://github.com/uidaholib/spec-lumber
 
 3. navigate to the Wiki within the spec-lumber repository
-     * NOTE: you should see the "edit" and "New Page" button towards the top right of the screen if you have editing access to the repository. If you don't have editing access, you'll need to contact Devin Becker or someone else in DDS to add you to the repository.
+     * NOTE: you should see the "edit" and "New Page" button towards the top right of the screen if you have editing access to the repository. If you don't have editing access, you'll need to contact DDS to add you to the repository.
 
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki1.JPG)
+
+### Step 2: create a new page
+1. click on the "New Page" button at the top right of the screen
+
+![](https://harvester.lib.uidaho.edu/assets/img/wiki2.JPG)
+
+It will take you to a new screen to create a new page in an editor. This editor uses Markdown language. See this [Basic Syntax](https://www.markdownguide.org/basic-syntax/) guide for a refresher.
