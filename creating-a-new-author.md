@@ -25,6 +25,8 @@
 
 2. open the "_writers" folder
 
+![](https://harvester.lib.uidaho.edu/assets/img/authors2.JPG)
+
 3. right-click on a current markdown file in the "_writers" folder and click on "copy"
 
 4. hit `CTRL + V` on your keyboard. A copy of that file should appear in the "_writers" folder
