@@ -8,7 +8,7 @@
      * [commit](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-6-commit-your-changes)
      * [push](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-7-push-your-changes)
 * [include screenshots in the Wiki](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-8-include-screenshots-in-the-wiki)
-* [link to specific steps]
+* [link to specific steps](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-9-link-to-specific-steps)
 
 
 ***
