@@ -5,6 +5,11 @@
      * Google sign-up responses
      * UIdaho Account Management
 
+* add recent sign-ups to the UIdaho Account Management system
+1. navigate to the Microsoft sign-up responses page
+
+![](https://harvester.lib.uidaho.edu/assets/img/newsletter1.JPG)
+
 * create the newsletter
      * you'll want to go to https://harvester.lib.uidaho.edu/newsletter and just copy as many posts since the last newsletter
      * go to your Outlook email in your web browser (you can't use the application because it not format correctly) and paste the contents into a new email
