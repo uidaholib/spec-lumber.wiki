@@ -5,7 +5,7 @@
      * Google sign-up responses
      * [UIdaho Account Management](https://help.uidaho.edu/#/)
 * [add recent sign-ups to the UIdaho Account Management system](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter#step-1-add-recent-sign-ups-to-the-uidaho-account-management-system)
-* create the newsletter
+* [create the newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter#step-2-create-the-newsletter)
 
 ***
 
