@@ -44,3 +44,4 @@ To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual S
 
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki4.JPG)
 
+### Step 4: include the screenshot in the Wiki page
