@@ -5,9 +5,10 @@
 * [add screenshots to the repository](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-3-add-screenshots-to-the-repository)
 * push changes (this is a 3-step process)
      * [stage](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-4-stage-your-changes)
-     * commit
-     * push
-* include screenshots in the Wiki
+     * [commit](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-6-commit-your-changes)
+     * [push](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-7-push-your-changes)
+* [include screenshots in the Wiki](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-8-include-screenshots-in-the-wiki)
+* [link to specific steps]
 
 
 ***
@@ -76,3 +77,8 @@ To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual S
 2. The include command in the Wiki editor is: `![](https://harvester.lib.uidaho.edu/assets/img/image.jpg)` 
      * NOTE: the "image.jpg" at the end of the include is just the file and extension of whatever file you're pointing to. 
      * NOTE: the extension is case-sensitive. If your file is .JPG and you write .jpg in the include command, it won't work. 
+
+### Step 9: link to specific steps
+1. to link to a specific step, exit the editor by clicking on "Save Page" at the bottom and view the page as you normally would. Hover over the "Step" (or any other Heading) you want to link to, and you'll see a little link icon pop up on the left side of the Heading. Click on that link and it will change the URL to go to that part of the page. Copy the URL, open the Wiki editor again, and paste the link to hyperlink text in Markdown format.
+
+![](https://harvester.lib.uidaho.edu/assets/img/wiki5.JPG)
