@@ -10,6 +10,9 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/newsletter1.JPG)
 
+2. click on "Open in Excel"
+This will download an Excel spreadsheet to your computer. Open it and identify the email addresses that were added since the last Harvester newsletter went out.
+
 * create the newsletter
      * you'll want to go to https://harvester.lib.uidaho.edu/newsletter and just copy as many posts since the last newsletter
      * go to your Outlook email in your web browser (you can't use the application because it not format correctly) and paste the contents into a new email
