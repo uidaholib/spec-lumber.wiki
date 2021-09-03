@@ -4,7 +4,7 @@
 * [create a new Wiki page](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-2-create-a-new-wiki-page)
 * [add screenshots to the repository](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-3-add-screenshots-to-the-repository)
 * push changes (this is a 3-step process)
-     * stage
+     * [stage](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-4-stage-your-changes)
      * commit
      * push
 * include screenshots in the Wiki
