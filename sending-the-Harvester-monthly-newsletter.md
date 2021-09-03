@@ -10,8 +10,7 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/newsletter1.JPG)
 
-2. click on "Open in Excel"
-This will download an Excel spreadsheet to your computer. Open it and identify the email addresses that were added since the last Harvester newsletter went out.
+2. click on "Open in Excel." This will download an Excel spreadsheet to your computer. Open it and identify the email addresses that were added since the last Harvester newsletter went out (newest sign-ups should be at the bottom of the spreadsheet).
 
 * create the newsletter
      * you'll want to go to https://harvester.lib.uidaho.edu/newsletter and just copy as many posts since the last newsletter
