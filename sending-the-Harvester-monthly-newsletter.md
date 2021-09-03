@@ -23,6 +23,11 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/newsletter3.JPG)
 
+6. clicking on "Members" should take you to a page that lists all the emails added to the "lib-harvester" group. To add an email, click on "Add" at the top, enter the email address, and confirm "Add Members" at the bottom
+
+![](https://harvester.lib.uidaho.edu/assets/img/newsletter4.JPG)
+
+![](https://harvester.lib.uidaho.edu/assets/img/newsletter5.JPG)
 
 * create the newsletter
      * you'll want to go to https://harvester.lib.uidaho.edu/newsletter and just copy as many posts since the last newsletter
