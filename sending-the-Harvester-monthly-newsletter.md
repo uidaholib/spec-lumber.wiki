@@ -43,5 +43,5 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/newsletter6.JPG)
 
 3. go to a past newsletter and copy/paste the email signature at the bottom. It's the standard UI signature but with the department listed instead of a specific person
-4. once the email is formatted and ready to go, add "Idaho Harvester newsletter [month][year]" in the Subject Line. Having the subject line the same each month makes it easy to search for past issues. 
+4. once the email is formatted and ready to go, add "Idaho Harvester newsletter [month][year]" in the Subject Line. Having the subject line the same each month makes it easy to search for past newsletters. 
 5. send the email to lib-harvester@uidaho.edu
