@@ -14,7 +14,7 @@ This wiki should answer questions regarding the style and coding practices requi
 - [adding a YouTube video to the Lumber collection](https://github.com/uidaholib/spec-lumber/wiki/Adding-a-YouTube-video-to-the-Lumber-collection)
 - [creating a new series](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-series)
 - [creating a new author](https://github.com/uidaholib/spec-lumber/wiki/creating-a-new-author)
-- [creating Wiki instructions]
+- [creating Wiki instructions](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions)
 - [sending the Harvester monthly newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter)
 
 ### Style Guide
