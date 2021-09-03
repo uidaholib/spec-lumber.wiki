@@ -12,12 +12,17 @@
 
 2. click on "Open in Excel." This will download an Excel spreadsheet to your computer. Open it and identify the email addresses that were added since the last Harvester newsletter went out (newest sign-ups should be at the bottom of the spreadsheet).
 
-![](https://harvester.lib.uidaho.edu/assets/img/newsletter1.JPG)
+![](https://harvester.lib.uidaho.edu/assets/img/newsletter2.JPG)
 
 3. copy the email addresses that were added since the last Harvester newsletter went out
 
 4. go to the [UIdaho Account Management](https://help.uidaho.edu/#/) site and login with your standard UI credentials (the same credentials you use to login to your computer, your Outlook email, etc.)
      * NOTE: if you're unable to login, make sure you have access to this system. Ask Devin but I think you have to email ITS and they'll give you permission to access this system.
+
+5. navigate to the "Manage Groups" tab in the left-hand menu. The "lib-harvester" group should come up. Click on the little checkbox next to the group name and then click on "Members" at the top of the page.
+
+![](https://harvester.lib.uidaho.edu/assets/img/newsletter3.JPG)
+
 
 * create the newsletter
      * you'll want to go to https://harvester.lib.uidaho.edu/newsletter and just copy as many posts since the last newsletter
