@@ -35,7 +35,7 @@
 
 7. wait 30 minutes. All new additions to the "group" take at least 30 minutes to be fully part of the "lib-harvester@uidaho.edu" email group so if you email the group immediately after adding new emails, those new emails will not receive it. 
 
-Step 2: create the newsletter
+### Step 2: create the newsletter
      * you'll want to go to https://harvester.lib.uidaho.edu/newsletter and just copy as many posts since the last newsletter
      * go to your Outlook email in your web browser (you can't use the application because it not format correctly) and paste the contents into a new email
      * IMPORTANT: you must go to the end of each blog post and hit the `Return` key TWICE. This ensures there will be enough spacing between each post so they look distinctly different from each other. Without this step, the posts are too close together in the email and are difficult to browse through.
