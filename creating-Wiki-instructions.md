@@ -3,7 +3,7 @@
 * [navigate to the GitHub Repository](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-1-navigate-to-the-github-repository)
 * [create a new Wiki page](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-2-create-a-new-wiki-page)
 * [add screenshots to the repository](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-3-add-screenshots-to-the-repository)
-* [include screenshots in the Wiki]
+* [include screenshots in the Wiki](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-4-include-screenshots-in-the-wiki)
 
 
 ***
