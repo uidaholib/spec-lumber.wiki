@@ -3,7 +3,7 @@
 * acquire access to 3 places
      * Microsoft sign-up responses
      * Google sign-up responses
-     * UIdaho Account Management
+     * [UIdaho Account Management](https://help.uidaho.edu/#/)
 
 * add recent sign-ups to the UIdaho Account Management system
 1. navigate to the Microsoft sign-up responses page
@@ -11,6 +11,13 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/newsletter1.JPG)
 
 2. click on "Open in Excel." This will download an Excel spreadsheet to your computer. Open it and identify the email addresses that were added since the last Harvester newsletter went out (newest sign-ups should be at the bottom of the spreadsheet).
+
+![](https://harvester.lib.uidaho.edu/assets/img/newsletter1.JPG)
+
+3. copy the email addresses that were added since the last Harvester newsletter went out
+
+4. go to the [UIdaho Account Management](https://help.uidaho.edu/#/) site and login with your standard UI credentials (the same credentials you use to login to your computer, your Outlook email, etc.)
+     * NOTE: if you're unable to login, make sure you have access to this system. Ask Devin but I think you have to email ITS and they'll give you permission to access this system.
 
 * create the newsletter
      * you'll want to go to https://harvester.lib.uidaho.edu/newsletter and just copy as many posts since the last newsletter
