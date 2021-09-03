@@ -49,3 +49,6 @@ To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual S
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki4.JPG)
 
 ### Step 4: include screenshots in the Wiki
+
+The include command in the Wiki editor is: `![](https://harvester.lib.uidaho.edu/assets/img/image.jpg)` Note that the "image.jpg" at the end of the include is just the file and extension of whatever file you're pointing to. 
+     * NOTE: the extension is case-sensitive. If your file is .JPG and you write .jpg in the include command, it won't work. 
