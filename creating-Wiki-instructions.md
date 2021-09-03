@@ -1,6 +1,10 @@
 ### checklist for creating Wiki instructions
 
-* navigate to the GitHub Repository
+* [navigate to the GitHub Repository](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-1-navigate-to-the-github-repository)
+* [create a new Wiki page]
+* [add screenshots to the repository]
+* [include screenshots in the Wiki]
+
 
 ***
 
@@ -14,7 +18,7 @@
 
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki1.JPG)
 
-### Step 2: create a new page
+### Step 2: create a new Wiki page
 1. click on the "New Page" button at the top right of the screen
 
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki2.JPG)
@@ -24,8 +28,8 @@ It will take you to a new screen to create a new page in an editor. This editor 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki3.JPG)
 
-### Step 3: adding screenshots
-To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual Studio Code.
+### Step 3: add screenshots to the repository
+To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual Studio Code. Please note that adding screenshots to the "Assets" folder means you can link to them but they will not show up on the Harvester as a digital object!
 
 1. fetch origin from spec-lumber repository in GitHub Desktop
      * Open GitHub Desktop
@@ -44,4 +48,4 @@ To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual S
 
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki4.JPG)
 
-### Step 4: include the screenshot in the Wiki page
+### Step 4: include screenshots in the Wiki
