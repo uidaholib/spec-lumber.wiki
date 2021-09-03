@@ -3,7 +3,11 @@
 * [navigate to the GitHub Repository](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-1-navigate-to-the-github-repository)
 * [create a new Wiki page](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-2-create-a-new-wiki-page)
 * [add screenshots to the repository](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-3-add-screenshots-to-the-repository)
-* [include screenshots in the Wiki](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions#step-4-include-screenshots-in-the-wiki)
+* push changes (this is a 3-step process)
+     * stage
+     * commit
+     * push
+* include screenshots in the Wiki
 
 
 ***
@@ -48,8 +52,27 @@ To add screenshots to Wiki instructions, you'll need GitHub Desktop and Visual S
 
 ![](https://harvester.lib.uidaho.edu/assets/img/wiki4.JPG)
 
-### Step 4: include screenshots in the Wiki
+### Step 4: stage your changes
+1. 1. Go to the Source Control view in Visual Studio Code
 
-1. The include command in the Wiki editor is: `![](https://harvester.lib.uidaho.edu/assets/img/image.jpg)` 
+![](https://harvester.lib.uidaho.edu/assets/img/image4.png)
+
+2. click on the "+" (plus) symbol to stage your changes
+
+![](https://harvester.lib.uidaho.edu/assets/img/image12.png)
+
+### Step 6: commit your changes
+
+1. once your changes are staged, add a descriptive message about what your changes are. Then click on the "checkmark" to commit your changes to your local GitHub repository on your local machine
+
+### Step 7: push your changes
+1. open GitHub Desktop. You should see your descriptive message on the bottom left. If you've committed changes by accident, you can undo your commit here. If you want to push your commit, click on "Push Origin" at the top. This will push your commits to the cloud GitHub Repo, and will make your changes live on the Harvester website in approx. 5-10 minutes.
+
+![](https://harvester.lib.uidaho.edu/assets/img/image2.png)
+
+### Step 8: include screenshots in the Wiki
+1. go back to the [spec-lumber repository](https://github.com/uidaholib/spec-lumber) and navigate to your new Wiki page. Open the editor.
+
+2. The include command in the Wiki editor is: `![](https://harvester.lib.uidaho.edu/assets/img/image.jpg)` 
      * NOTE: the "image.jpg" at the end of the include is just the file and extension of whatever file you're pointing to. 
      * NOTE: the extension is case-sensitive. If your file is .JPG and you write .jpg in the include command, it won't work. 
