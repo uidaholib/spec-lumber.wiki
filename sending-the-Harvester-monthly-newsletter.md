@@ -2,7 +2,7 @@
 
 * acquire access to 3 places
      * Microsoft sign-up responses (contact Devin for permission - he is the "owner" of the form)
-     * Google sign-up responses
+     * Google sign-up responses (login with the libspec Google account)
      * [UIdaho Account Management](https://help.uidaho.edu/#/)
 * [add recent sign-ups to the UIdaho Account Management system](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter#step-1-add-recent-sign-ups-to-the-uidaho-account-management-system)
 * [create the newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter#step-2-create-the-newsletter)
