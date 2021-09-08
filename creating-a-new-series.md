@@ -39,3 +39,5 @@
 6. edit the information in the file
 
 ![](https://harvester.lib.uidaho.edu/assets/img/series5.JPG)
+
+7. be sure to add your new series to the [Harvester Tag Library and Categories](https://docs.google.com/spreadsheets/d/1_ZeHg8UNci-fsATRW6tDfr6-Aq6VQHUlQpG9n7lh-Bc/edit?usp=sharing) Google sheet! 
