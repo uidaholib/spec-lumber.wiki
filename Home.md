@@ -19,7 +19,7 @@ This wiki should answer questions regarding the style and coding practices requi
 - [sending the Harvester monthly newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter)
 
 ### Main Web Checklists and Instructions
-- [updating Spec pages on the main Library website]()
+- [updating Spec pages on the main Library website](https://github.com/uidaholib/spec-lumber/wiki/updating-Spec-pages-on-the-main-Library-website)
 
 ### Style Guide
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
