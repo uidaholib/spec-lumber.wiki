@@ -24,4 +24,6 @@
 2. email both Evan and Olivia and let them know you pushed changes to the main-web-redesign_draft repository. They will make your changes live. (Unlike the Harvester, any changes to the main website must be approved by Evan and Olivia first, so they can catch any errors before going live.)
 
 ### Step 5: create new pages
-1. if you want to create new pages that don't already exist, 
+1. if you want to create new pages that don't already exist, you need to create a new markdown file inside that "special-collections" subfolder of "content" and format the page how you want. Preview it in jekyll before pushing. 
+2. if you want that new page to exist in the left-hand navigation menu on the Special Collection website, navigate to the "_data" folder in the left-hand menu of Visual Studio Code. Then navigate to the "config_pagesnav.yml" file inside that "_data" folder. Take a few moments to look at how the file is formatted - it's broken up into section (the top has the "About Section" and all of the dropdown menu items for that section). Remember that the green text are notes that the author wrote for other people to understand how the file is formatted. 
+3. once you've familiarized yourself with the format, scroll down to the "SPEC section." Look at it against the current website navigation menu. How you want your newly-created page to be displayed in the nav menu will determine how you code it. 
