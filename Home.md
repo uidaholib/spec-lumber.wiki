@@ -18,6 +18,9 @@ This wiki should answer questions regarding the style and coding practices requi
 - [creating Wiki instructions](https://github.com/uidaholib/spec-lumber/wiki/creating-Wiki-instructions)
 - [sending the Harvester monthly newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter)
 
+### Main Web Checklists and Instructions
+- [updating Spec pages on the main Library website]()
+
 ### Style Guide
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
 
