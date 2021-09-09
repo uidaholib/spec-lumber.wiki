@@ -2,6 +2,10 @@
 
 This wiki should answer questions regarding the style and coding practices required for contributing to the University of Idaho Library's Harvester Blog.
 
+### Checklists regarding software related to the Harvester.
+- GitHub Desktop
+     - pulling an existing repository that you've never pulled before
+- Visual Studio Code
 
 ### Checklists and Instructions for Creating a Blog Post
 - [blog post with Image/Objects in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection)
