@@ -1,10 +1,10 @@
 ### table of contents
-- unable to run jekyll s
-- jekyll issues in general
-- unable to generate derivatives
-- PDF include doesn't work
-- some weird error from Git
-- broken images
+- [unable to run jekyll s](https://github.com/uidaholib/spec-lumber/wiki/Troubleshooting-Common-Errors-and-Fixes#unable-to-run-jekyll-s)
+- [jekyll issues in general](https://github.com/uidaholib/spec-lumber/wiki/Troubleshooting-Common-Errors-and-Fixes#jekyll-issues-in-general)
+- [unable to generate derivatives](https://github.com/uidaholib/spec-lumber/wiki/Troubleshooting-Common-Errors-and-Fixes#unable-to-generate-derivatives)
+- [PDF include doesn't work](https://github.com/uidaholib/spec-lumber/wiki/Troubleshooting-Common-Errors-and-Fixes#pdf-include-doesnt-work)
+- [some weird error from Git](https://github.com/uidaholib/spec-lumber/wiki/Troubleshooting-Common-Errors-and-Fixes#some-weird-error-from-git)
+- [broken images](https://github.com/uidaholib/spec-lumber/wiki/Troubleshooting-Common-Errors-and-Fixes#broken-image)
 
 ## unable to run jekyll s
 
