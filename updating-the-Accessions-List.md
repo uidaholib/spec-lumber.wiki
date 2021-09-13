@@ -5,7 +5,7 @@
 - [open GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-3-open-github-desktop)
 - [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-4-open-visual-studio-code)
 - [preview your changes](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-5-preview-your-changes)
-- push your changes
+- [push your changes](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-6-push-your-changes)
 - email Evan and Olivia
 
 ---
