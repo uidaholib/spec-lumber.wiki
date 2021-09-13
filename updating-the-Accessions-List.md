@@ -1,7 +1,7 @@
 ### checklists and instructions for updating the Accessions List on the Spec portion of the main Library website (NOT related to the Harvester!!)
 
 - [update the correct csv spreadsheet](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-1-update-the-csv-spreadsheet)
-- download the csv from Google Sheets
+- [download the csv from Google Sheets](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-2-download-the-csv)
 - open GitHub Desktop
 - open Visual Studio Code
 - preview your changes
