@@ -1,7 +1,11 @@
 ### checklists and instructions for updating the Accessions List on the Spec portion of the main Library website (NOT related to the Harvester!!)
 
-- step one
-- step two
+- update the correct csv spreadsheet
+- download the csv from Google Sheets
+- open GitHub Desktop
+- open Visual Studio Code
+- preview your changes
+- push your changes
 
 ---
 
