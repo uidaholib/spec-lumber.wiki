@@ -2,10 +2,11 @@
 
 - [update the correct csv spreadsheet](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-1-update-the-csv-spreadsheet)
 - [download the csv from Google Sheets](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-2-download-the-csv)
-- open GitHub Desktop
+- [open GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-3-open-github-desktop)
 - open Visual Studio Code
 - preview your changes
 - push your changes
+- email Evan and Olivia
 
 ---
 
@@ -55,3 +56,9 @@
 ### Step 5: preview your changes
 
 ### Step 6: push your changes
+
+### Step 7: email Evan and Olivia
+This is important! Unlike the Harvester, all changes that we make to the main Library website have to be approved and made live by Evan or Olivia. Email them both at the same time with this information:
+     * you just pushed some changes to the main-web-redesign_draft repository
+     * give a brief summary of what your changes are
+     * let them know if there's any timeframe when you need the changes by (if there's no rush on the request, let them know)
