@@ -3,7 +3,7 @@
 - [update the correct csv spreadsheet](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-1-update-the-csv-spreadsheet)
 - [download the csv from Google Sheets](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-2-download-the-csv)
 - [open GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-3-open-github-desktop)
-- open Visual Studio Code
+- [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-4-open-visual-studio-code)
 - preview your changes
 - push your changes
 - email Evan and Olivia
