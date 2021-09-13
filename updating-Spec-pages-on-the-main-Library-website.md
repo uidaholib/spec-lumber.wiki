@@ -1,7 +1,9 @@
 ### checklist for updating Spec pages on the main Library website
 
-- step 1
-- step 2
+- fetch origin from the main-web-redesign_draft repostiroy in GitHub Desktop
+- open Visual Studio Code
+- navigate to the Special Collections section of files
+- update existing pages or create new pages
 
 ---
 
