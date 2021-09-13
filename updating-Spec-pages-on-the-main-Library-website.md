@@ -8,7 +8,8 @@
 ### Step 1: fetch origin from the main-web-redesign_draft repository in GitHub Desktop
 1. open GitHub Desktop
 2. set "Current Repository" to "main-web-redesign_draft"
-3. click "fetch origin"
+3. set "Current Branch" to "main"
+5. click "fetch origin"
 
 ![](https://harvester.lib.uidaho.edu/assets/img/mainweb1.JPG)
 
