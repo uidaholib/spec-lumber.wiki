@@ -16,6 +16,8 @@
 ### Step 2: open Visual Studio Code
 1. open GitHub Desktop and click "Open in Visual Studio Code." This will open the main-web-redesign_draft repository in Visual Studio Code.
 
+![](https://harvester.lib.uidaho.edu/assets/img/mainweb2.JPG)
+
 ### Step 3: navigate to the Special Collections section of files
 1. open the "content" folder in the left-hand menu
 2. open the "special-collections" subfolder in the left-hand menu. All of the files in this subfolder are related to Spec webpages. 
