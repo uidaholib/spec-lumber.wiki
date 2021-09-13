@@ -10,7 +10,7 @@
 2. set "Current Repository" to "main-web-redesign_draft"
 3. click "fetch origin"
 
-[insert image]
+![](https://harvester.lib.uidaho.edu/assets/img/mainweb1.JPG)
 
 ### Step 2: open Visual Studio Code
 1. open GitHub Desktop and click "Open in Visual Studio Code." This will open the main-web-redesign_draft repository in Visual Studio Code.
