@@ -4,7 +4,7 @@
 - [download the csv from Google Sheets](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-2-download-the-csv)
 - [open GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-3-open-github-desktop)
 - [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-4-open-visual-studio-code)
-- preview your changes
+- [preview your changes](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-5-preview-your-changes)
 - push your changes
 - email Evan and Olivia
 
@@ -54,6 +54,9 @@
 ![](https://harvester.lib.uidaho.edu/assets/img/mainweb2.JPG)
 
 ### Step 5: preview your changes
+1. open the terminal
+     * make sure your terminal is set to "Bash" or "Git Bash"
+2. run `jekyll s`
 
 ### Step 6: push your changes
 
