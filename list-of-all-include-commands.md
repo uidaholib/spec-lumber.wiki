@@ -10,10 +10,12 @@
 - `{% include feature/image.html objectid="lumber###' %}`
      - use this for images that are added to the Lumber collection (grab the objectid from the [lumber spreadsheet](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing))
 - `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
+     - use this for images that are NOT in the Lumber collection
 
 ### digital-image.html includes
 - `{% include feature/digital-image.html collection="path" objectid="objectid" %}`
 - `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
+- `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
 
 ### item-pdf-embed.html includes
 - `{% include feature/item-pdf-embed.html objectid="lumber###" %}`
