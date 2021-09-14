@@ -21,3 +21,7 @@ Make sure that your posts that you want included match their `categories` variab
 ```
 categories: [Wilderness Wednesday]
 ```
+
+### Tag and Series List
+
+The [Tag Library and List of established series](https://docs.google.com/spreadsheets/d/1_ZeHg8UNci-fsATRW6tDfr6-Aq6VQHUlQpG9n7lh-Bc/edit?usp=sharing) is saved in the Spec Google Drive.
