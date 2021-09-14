@@ -13,6 +13,7 @@
      - use this for images that are NOT in the Lumber collection
 
 ### digital-image.html includes
+For specific instructions on each collection, see the [digital collections and paths FOR HARVESTER](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. The third include command listed here will work for collections that you can't figure out - it's a fail-safe!
 - `{% include feature/digital-image.html collection="path" objectid="objectid" %}`
 - `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
 - `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
