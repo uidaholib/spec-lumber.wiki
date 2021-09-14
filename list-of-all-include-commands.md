@@ -11,10 +11,11 @@
 - `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
 
 ### digital-image.html includes
-For specific instructions on each collection, see the [digital collections and paths FOR HARVESTER](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. The third include command listed here will work for collections that you can't figure out - it's a fail-safe!
+For specific instructions on each collection, see the [digital collections and paths FOR HARVESTER](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. 
 - `{% include feature/digital-image.html collection="path" objectid="objectid" %}`
 - `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
 - `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
+     - use this for images in digital collections that don't seem to work with the first 2 include commands. This is a fail-safe, it'll work every time, it's just not preferred because you're manually adding the image rather than automatically pulling it from the digital collection JSON files.
 
 ### item-pdf-embed.html includes
 - `{% include feature/item-pdf-embed.html objectid="lumber###" %}`
