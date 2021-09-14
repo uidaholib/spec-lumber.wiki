@@ -10,6 +10,7 @@ The type of cover-image depends on what image you're using.
 
 ### using an image or PDF from the Lumber collection
 Use the objectid (lumber###) in the `cover-image` field in the frontmatter of the post.
+- NOTE: it's the same process for a PDF because a full-size jpg of the front page is generated in the `rake generate_derivatives` command, even with PDF files. So, you don't need to do anything special to use the front page of a PDF as a cover-image.
 
 [coverimage1.JPG]
 
