@@ -2,7 +2,7 @@
 
 - [image.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#imagehtml)
 - [digital-image.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#digital-imagehtml-includes)
-- [item-pdf-embed.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#item-pdf-embedhtml-includes)
+- [pdf includes](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#pdf-includes)
 
 ---
 
@@ -17,7 +17,7 @@ For specific instructions on each collection, see the [digital collections and p
 - `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
      - use this for images in digital collections that don't seem to work with the first 2 include commands. This is a fail-safe, it'll work every time, it's just not preferred because you're manually adding the image rather than automatically pulling it from the digital collection JSON files.
 
-### item-pdf-embed.html includes
+### pdf includes
 - `{% include feature/item-pdf-embed.html objectid="lumber###" %}`
      - use this for pdfs that are included in the Lumber collection
 - `{% include feature/digital-pdf-image.html objectid="lumber###" %}`
