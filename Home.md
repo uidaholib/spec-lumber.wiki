@@ -23,6 +23,7 @@ This wiki should answer questions regarding the style and coding practices requi
 - [sending the Harvester monthly newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter)
 - [cover image options for blog posts](https://github.com/uidaholib/spec-lumber/wiki/cover-image-options-for-blog-posts)
 - [list of all include commands](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands)
+- [how to fill the Lumber spreadsheet](https://github.com/uidaholib/spec-lumber/wiki/how-to-fill-the-Lumber-spreadsheet)
 
 ### Style Guide
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
