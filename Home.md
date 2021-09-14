@@ -2,7 +2,7 @@
 
 This wiki should answer questions regarding the style and coding practices required for contributing to the University of Idaho Library's Harvester Blog.
 
-### Checklists regarding software related to the Harvester.
+### Checklists and Instructions regarding software related to the Harvester.
 - GitHub Desktop
      - [cloning a repository that you've never cloned before](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before)
 - Visual Studio Code
