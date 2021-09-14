@@ -58,7 +58,7 @@ For instructions on specific edits, see [updating the Accessions List](https://g
 3. once you've familiarized yourself with the format, scroll down to the "SPEC section." Look at it against the current website navigation menu. How you want your newly-created page to be displayed in the nav menu will determine how you code it. 
 
 ### Step 6: push changes
-Please refer to Step 14-16 of Checklist for a Blog Post with Objects Added to the Lumber Collection. The steps are the same.
+Please refer to Step 14-16 of [Checklist for a Blog Post with Objects Added to the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection). The steps are the same.
 - to Stage changes, see [Step 14](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-14-stage-your-changes)
 - to Commit changes, see [Step 15](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-15-commit-your-changes)
 - to Push changes, see [Step 16](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-16-push-your-changes)
