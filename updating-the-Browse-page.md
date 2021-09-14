@@ -1,0 +1,3 @@
+### checklists and instructions for updating the [Browse Collections](https://www.lib.uidaho.edu/special-collections/browse.html) page on the Spec portion of the main Library website (NOT related to the Harvester!!)
+
+Go through the exact same steps for [updating the Accessions List](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List) EXCEPT, use the file `spec_collections_master`.
