@@ -1,0 +1,17 @@
+### list of all `include` commands
+
+- images
+- pdfs
+
+---
+
+### `image.html` includes
+- `{% include feature/image.html objectid="lumber###' %}`
+- `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
+
+### `digital-image.html` includes
+- `{% include feature/digital-image.html collection="path" objectid="objectid" %}`
+- `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
+
+### `item-pdf-embed.html` includes
+- `{% include feature/item-pdf-embed.html objectid="lumber###" %}`
