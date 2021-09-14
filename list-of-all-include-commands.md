@@ -1,6 +1,6 @@
 ### list of all `include` commands
 
-- image.html
+- [image.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#imagehtml)
 - digital-image.html
 - item-pdf-embed.html
 
