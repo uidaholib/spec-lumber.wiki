@@ -27,3 +27,15 @@ For this example, we'll clone the [uidaholib/iwi_source repository](https://gith
 ### Step 6: enter the repository URL
 
 [clone4.JPG]
+
+### Step 7: set the Current Repository and Current Branch
+
+[clone5.JPG]
+
+### Step 8: fetch origin
+
+[clone6.JPG]
+
+### Step 9: open in Visual Studio Code
+
+[clone7.JPG]
