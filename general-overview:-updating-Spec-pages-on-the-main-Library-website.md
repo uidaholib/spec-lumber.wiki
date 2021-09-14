@@ -9,7 +9,7 @@ This set of instructions is slightly different than other instructions. Since th
 ### checklist and a general overview of updating Spec pages on the main Library website
 
 - [fetch origin from the main-web-redesign_draft repostiroy in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-1-fetch-origin-from-the-main-web-redesign_draft-repository-in-github-desktop)
-- open Visual Studio Code
+- [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-2-open-visual-studio-code)
 - navigate to the Special Collections section of files
 - update existing pages or create new pages
 
