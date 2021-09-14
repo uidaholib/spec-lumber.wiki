@@ -1,6 +1,6 @@
 ### checklist for updating Spec pages on the main Library website
 
-- fetch origin from the main-web-redesign_draft repostiroy in GitHub Desktop
+- [fetch origin from the main-web-redesign_draft repostiroy in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-1-fetch-origin-from-the-main-web-redesign_draft-repository-in-github-desktop)
 - open Visual Studio Code
 - navigate to the Special Collections section of files
 - update existing pages or create new pages
