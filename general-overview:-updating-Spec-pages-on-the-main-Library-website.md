@@ -10,7 +10,9 @@ This set of instructions is slightly different than other instructions. Since th
 
 - [fetch origin from the main-web-redesign_draft repostiroy in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-1-fetch-origin-from-the-main-web-redesign_draft-repository-in-github-desktop)
 - [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-2-open-visual-studio-code)
-- navigate to the Special Collections section of files
+- navigate to the Special Collections sections of files
+     - `content/special-collections`
+     - `data` (csv files that begin with `spec_` such as `spec_accession_list.csv` or `spec_searchtools.csv`)
 - update existing pages or create new pages
 
 ---
@@ -30,7 +32,14 @@ This set of instructions is slightly different than other instructions. Since th
 
 ### Step 3: navigate to the Special Collections section of files
 1. open the "content" folder in the left-hand menu
+
+![](https://harvester.lib.uidaho.edu/assets/img/overview1.JPG)
+
 2. open the "special-collections" subfolder in the left-hand menu. All of the files in this subfolder are related to Spec webpages. 
+
+![](https://harvester.lib.uidaho.edu/assets/img/overview2.JPG)
+
+![](https://harvester.lib.uidaho.edu/assets/img/overview3.JPG)
 
 ### Step 4: update existing pages
 1. if you simply need to update information on an existing page (for example, updating Reading Room hours), you'll just navigate to those pages, make your changes, hit `CTRL + S`, and run `jekyll s` in the terminal (like you would for the Harvester). This will take you to the library home page - you can navigate to the Spec home page like you normally would, or you can add `/special-collections/` to the end of the URL (so it would be http://127.0.0.1:4000/special-collections/). Preview your changes, and then push them (like you would for the Harvester). 
