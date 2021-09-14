@@ -21,4 +21,4 @@ For specific instructions on each collection, see the [digital collections and p
 - `{% include feature/item-pdf-embed.html objectid="lumber###" %}`
      - use this for pdfs that are included in the Lumber collection
 - `{% include feature/digital-pdf-image.html objectid="lumber###" %}` or `{% include feature/digital-pdf-embed.html objectid="lumber###" %}`
-     - use this for pdfs that are currently in CONTENTdm or the Digital Collections. NOTE: sometimes this include does not work, depending on the collection. In that case, you can right-click on the pdf, open image in new tab, and copy the URL for just that image, and use this include: `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
+     - use this for pdfs that are currently in CONTENTdm or the Digital Collections. NOTE: sometimes these includes do not work, depending on the collection. In that case, you can right-click on the pdf, open image in new tab, and copy the URL for just that image, and use this include: `{% include feature/image.html objectid="link to object' link="link to page" caption="whatever the caption is" %}`
