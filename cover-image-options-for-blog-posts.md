@@ -15,6 +15,8 @@ Use the objectid (lumber###) in the `cover-image` field in the frontmatter of th
 
 [coverimage2.JPG]
 
+### using an image from a Digital Collection
+
 ### using an external image
 Copy and paste the URL into the `cover-image` field in the frontmatter of the post.
 
