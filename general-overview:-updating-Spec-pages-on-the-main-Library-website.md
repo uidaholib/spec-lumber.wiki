@@ -15,7 +15,7 @@ For instructions on specific edits, see [updating the Accessions List](https://g
 - [navigate to the Special Collections sections of files](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-3-navigate-to-the-special-collections-section-of-files)
 - [update existing pages](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-4-optional-update-existing-pages) (optional)
 - [create new pages](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-5-optional-create-new-pages) (optional)
-- [push changes](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-6-push-your-changes) (this is a 3-step process)
+- [push changes](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-6-push-changes) (this is a 3-step process)
      - stage
      - commit
      - push
@@ -57,10 +57,11 @@ For instructions on specific edits, see [updating the Accessions List](https://g
 2. if you want that new page to exist in the left-hand navigation menu on the Special Collection website, navigate to the "_data" folder in the left-hand menu of Visual Studio Code. Then navigate to the "config_pagesnav.yml" file inside that "_data" folder. Take a few moments to look at how the file is formatted - it's broken up into section (the top has the "About Section" and all of the dropdown menu items for that section). Remember that the green text are notes that the author wrote for other people to understand how the file is formatted. 
 3. once you've familiarized yourself with the format, scroll down to the "SPEC section." Look at it against the current website navigation menu. How you want your newly-created page to be displayed in the nav menu will determine how you code it. 
 
-### Step 6: push your changes
-1. to Stage your changes, see [Step 14](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-14-stage-your-changes) of Checklist for a Blog Post with Objects Added to the Lumber Collection. The steps are the same.
-2. to Commit your changes, see [Step 15](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-15-commit-your-changes) of Checklist for a Blog Post with Objects Added to the Lumber Collection. The steps are the same.
-3. to Push your changes, see [Step 16](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-16-push-your-changes) of Checklist of a Blog Post with Objects Added to the Lumber Collection. The steps are the same.
+### Step 6: push changes
+Please refer to Step 14-16 of Checklist for a Blog Post with Objects Added to the Lumber Collection. The steps are the same.
+- to Stage changes, see [Step 14](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-14-stage-your-changes)
+- to Commit changes, see [Step 15](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-15-commit-your-changes)
+- to Push changes, see [Step 16](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-16-push-your-changes)
 
 ### Step 7: email Evan and Olivia
 This is important! Unlike the Harvester, all changes that we make to the main Library website have to be approved and made live by Evan or Olivia. Email them both at the same time with this information:
