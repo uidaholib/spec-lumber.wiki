@@ -1,4 +1,4 @@
-### checklists and instructions for updating the Accessions List on the Spec portion of the main Library website (NOT related to the Harvester!!)
+### checklists and instructions for updating the [Accessions List](https://www.lib.uidaho.edu/special-collections/accessions.html) on the Spec portion of the main Library website (NOT related to the Harvester!!)
 
 - [update the correct csv spreadsheet](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-1-update-the-csv-spreadsheet)
 - [download the csv from Google Sheets](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List#step-2-download-the-csv)
