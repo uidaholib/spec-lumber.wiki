@@ -4,6 +4,10 @@
 - [digital-image.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#digital-imagehtml-includes)
 - [pdf includes](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#pdf-includes)
 
+**NOTE:** you can always search for the base command in Visual Studio Code to see other examples of when a command was used!
+
+![](https://harvester.lib.uidaho.edu/assets/img/include1.JPG)
+
 ---
 
 ### image.html
