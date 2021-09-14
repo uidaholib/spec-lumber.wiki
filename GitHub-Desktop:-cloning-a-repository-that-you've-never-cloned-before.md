@@ -2,15 +2,15 @@
 
 PLEASE NOTE: there is more than one way to clone a GitHub repository to GitHub Desktop. This is the way Michelle does it but it's not the only way.
 
-- identify the repository you want to clone
-- open GitHub Desktop
-- click on "Current Repository"
-- click on "Add"
-- click on "Clone Repository"
-- enter the repository URL
-- set the Current Repository and Current Branch
-- fetch origin
-- open in Visual Studio Code
+- [identify the repository you want to clone](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-1-identify-the-repository-you-want-to-clone)
+- [open GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-2-open-github-desktop)
+- [click on "Current Repository"](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-3-click-on-current-repository)
+- [click on "Add"](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-4-click-on-add)
+- [click on "Clone Repository"](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-5-click-on-clone-repository)
+- [enter the repository URL](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-6-enter-the-repository-url)
+- [set the Current Repository and Current Branch](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-7-set-the-current-repository-and-current-branch)
+- [fetch origin](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-8-fetch-origin)
+- [open in Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before#step-9-open-in-visual-studio-code)
 
 ---
 
