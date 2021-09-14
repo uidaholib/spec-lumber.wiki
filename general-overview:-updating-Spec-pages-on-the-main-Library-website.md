@@ -15,7 +15,7 @@ For instructions on specific edits, see [updating the Accessions List](https://g
 - [navigate to the Special Collections sections of files](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-3-navigate-to-the-special-collections-section-of-files)
 - [update existing pages](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-4-optional-update-existing-pages) (optional)
 - [create new pages](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-5-optional-create-new-pages) (optional)
-- push changes (this is a 3-step process)
+- [push changes](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-6-push-your-changes) (this is a 3-step process)
      - stage
      - commit
      - push
