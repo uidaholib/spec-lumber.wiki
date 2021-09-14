@@ -1,4 +1,8 @@
-### checklist for updating Spec pages on the main Library website
+### Important Note
+This set of instructions is slightly different than other instructions. Since there are an infinite number of ways to edit the Spec website, these instructions offer a general guideline on how to begin editing. These pertain to the following examples of edits:
+- updating department hours or contact info
+- replacing images or videos
+- updating department policies
 
 - [fetch origin from the main-web-redesign_draft repostiroy in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-1-fetch-origin-from-the-main-web-redesign_draft-repository-in-github-desktop)
 - open Visual Studio Code
