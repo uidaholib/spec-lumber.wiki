@@ -1,6 +1,8 @@
 ### how to fill the Lumber spreadsheet
 These are instructions for student workers or new folks working in the [Lumber spreadsheet](https://docs.google.com/spreadsheets/d/1xWchO9307LPl_M6xZy00ttSFlqHV5UXS27k8EnrCOC0/edit?usp=sharing)!
 
+---
+
 ### Fields
 
 - **objectid**: REQUIRED. This is an artificial identification system. It should be "lumber###" (or however many numbers there are) and it cannot duplicate an existing identification number. Best practice is to look at the last one and follow the sequence to the next number.
