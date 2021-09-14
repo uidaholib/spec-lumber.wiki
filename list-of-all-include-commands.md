@@ -2,7 +2,7 @@
 
 - [image.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#imagehtml)
 - [digital-image.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#digital-imagehtml-includes)
-- item-pdf-embed.html
+- [item-pdf-embed.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#item-pdf-embedhtml-includes)
 
 ---
 
