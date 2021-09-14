@@ -22,5 +22,5 @@ Copy and paste the URL into the `cover-image` field in the frontmatter of the po
 
 ### using an image from a Digital Collection
 This option is the most complicated because each digital collection is different. See the [digital collections and paths FOR HARVESTER](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet for more information about options for the collection you're using as the `cover-image`. 
-     - NOTE: the above spreadsheet is based on DDS' spreadsheet, [digital collections and paths](https://docs.google.com/spreadsheets/d/1KkGi3G6CTU5q9td3S9zW8B5geaxLw1LtmMD0MIXv8oA/edit?usp=sharing) but edited specifically for the Harvester.
-     - NOTE: if a collection is has blank fields for "cover-image examples" or "Harvester include", it means that collection has not been tested yet. You can try to figure it out yourself, or contact Devin.
+- NOTE: the above spreadsheet is based on DDS' spreadsheet, [digital collections and paths](https://docs.google.com/spreadsheets/d/1KkGi3G6CTU5q9td3S9zW8B5geaxLw1LtmMD0MIXv8oA/edit?usp=sharing) but edited specifically for the Harvester.
+- NOTE: if a collection is has blank fields for "cover-image examples" or "Harvester include", it means that collection has not been tested yet. You can try to figure it out yourself, or contact Devin.
