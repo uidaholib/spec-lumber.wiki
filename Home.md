@@ -4,7 +4,7 @@ This wiki should answer questions regarding the style and coding practices requi
 
 ### Checklists regarding software related to the Harvester.
 - GitHub Desktop
-     - pulling an existing repository that you've never pulled before
+     - [cloning a repository that you've never cloned before](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before)
 - Visual Studio Code
 
 ### Checklists and Instructions for Creating a Blog Post
