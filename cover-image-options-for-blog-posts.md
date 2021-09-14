@@ -12,14 +12,14 @@ The type of cover-image depends on what image you're using.
 Use the objectid (lumber###) in the `cover-image` field in the frontmatter of the post.
 - NOTE: it's the same process for a PDF because a full-size jpg of the front page is generated in the `rake generate_derivatives` command, even with PDF files. So, you don't need to do anything special to use the front page of a PDF as a cover-image.
 
-[coverimage1.JPG]
+![](https://harvester.lib.uidaho.edu/assets/img/coverimage1.JPG)
 
-[coverimage2.JPG]
+![](https://harvester.lib.uidaho.edu/assets/img/coverimage2.JPG)
 
 ### using an external image
 Copy and paste the URL into the `cover-image` field in the frontmatter of the post.
 
-[coverimage3.JPG]
+![](https://harvester.lib.uidaho.edu/assets/img/coverimage3.JPG)
 
 ### using an image from a Digital Collection
 This option is the most complicated because each digital collection is different. See the [digital collections and paths FOR HARVESTER](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet for more information about options for the collection you're using as the `cover-image`. 
