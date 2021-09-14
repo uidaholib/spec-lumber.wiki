@@ -13,7 +13,9 @@ For instructions on specific edits, see [updating the Accessions List](https://g
 - [fetch origin from the main-web-redesign_draft repostiroy in GitHub Desktop](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-1-fetch-origin-from-the-main-web-redesign_draft-repository-in-github-desktop)
 - [open Visual Studio Code](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-2-open-visual-studio-code)
 - [navigate to the Special Collections sections of files](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-3-navigate-to-the-special-collections-section-of-files)
-- update existing pages or create new pages
+- [update existing pages](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-4-optional-update-existing-pages) (optional)
+- [create new pages](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-5-optional-create-new-pages) (optional)
+- [email Evan and Olivia](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website#step-6-email-evan-and-olivia)
 
 ---
 
