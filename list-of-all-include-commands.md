@@ -1,3 +1,7 @@
+### Note
+
+If you copy and paste an 'include' command into Visual Studio Code it may transcribe the quotation marks ("") incorrectly, causing an error. To fix this error, just delete the quotation marks that were copied and re-type them. 
+
 ### list of all `include` commands
 
 - [image.html](https://github.com/uidaholib/spec-lumber/wiki/list-of-all-include-commands#imagehtml)
