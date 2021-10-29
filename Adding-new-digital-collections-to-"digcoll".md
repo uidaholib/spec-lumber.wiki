@@ -2,7 +2,7 @@ When a new digital collection has been created, in order to pull images from it 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/digcoll1.jpg)
 
-#Step 1
+# Step 1
 
 To do this go to the digital collection's home page and click on the "Metadata JSON" button at the bottom of the page. 
 
