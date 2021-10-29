@@ -1,6 +1,6 @@
 When a new digital collection has been created, in order to pull images from it for Harvester posts, it must be added to the "digcoll" in the "_data" folder
 
-![https://harvester.lib.uidaho.edu/assets/img/digcoll1.jpg]()
+![digcoll1.jpg](https://harvester.lib.uidaho.edu/assets/img/digcoll1.jpg)
 
 To do this go to the digital collection's home page and click on the "Metadata JSON" button at the bottom of the page. 
 
