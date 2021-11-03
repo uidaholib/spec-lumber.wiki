@@ -8,6 +8,7 @@ This wiki should answer questions regarding the style and coding practices requi
 - Visual Studio Code
 
 ### Checklists and Instructions for Creating a Blog Post
+- [cleaning your text if you've written it in Word](https://github.com/uidaholib/spec-lumber/wiki/Cleaning-Your-Text-if-you've-written-your-post-in-Word)
 - [blog post with Image/Objects in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection)
 - [blog post with PDF(s)in the Lumber Collection](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-Blog-post-with-PDF(s)-in-the-Lumber-Collection)
 - [blog post referencing an item from Digital Collections](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-item-from-Digital-Collections)
