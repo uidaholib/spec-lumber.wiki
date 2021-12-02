@@ -81,7 +81,7 @@ If your terminal does NOT look like this, try the following:
 
 ### Step 11: add digital objects to post
 1. to add pdfs to the body of the post, use the following command and add the objectid from the Lumber csv spreadsheet:
-     `{% include feature/item-pdf-embed.html objectid=“lumber###” %}`
+     `{% include feature/item-pdf-embed.html objectid="lumber###" %}`
 
      * NOTE: check out [Including PDF Actions](https://github.com/uidaholib/spec-lumber/wiki/Including-PDF-Actions,-i.e.-when-to-use-the-'singleitem'-link-and-when-not-to) for all pdf include options and best practices
 
