@@ -90,7 +90,7 @@ If your terminal does NOT look like this, try the following:
 1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `rake dev` into the terminal
      * NOTE: the date field at the top must be set for the present day or before. If the date is set for the future, you won't be able to view the post in the preview.
 
-![](https://harvester.lib.uidaho.edu/assets/img/rake-dev.png)
+![](https://raw.githubusercontent.com/uidaholib/spec-lumber/a954276d61764765fb1597ba178c9466ba524c09/assets/img/rake-dev.png)
 
 NOTE: if you receive a terminal error like this, it means there is an error in the code that is preventing it from fully parsing. The error will tell you which file, line, and column to look in, so you can narrow your search for the error. Here is the terminal error it will show you:
 
