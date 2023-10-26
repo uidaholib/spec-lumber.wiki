@@ -87,7 +87,7 @@ If your terminal does NOT look like this, try the following:
 `{% include feature/image.html objectid="lumber###;lumber###;lumber###" %}`
 
 ### Step 13: preview your post
-1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `rake dev` into the terminal
+1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `rake dev` into the terminal. Hold down command and click on the server address (e.g., http://127.0.0.1:4000) to open the site preview.
      * NOTE: the date field at the top must be set for the present day or before. If the date is set for the future, you won't be able to view the post in the preview.
 
 ![](https://raw.githubusercontent.com/uidaholib/spec-lumber/a954276d61764765fb1597ba178c9466ba524c09/assets/img/rake-dev.png)
