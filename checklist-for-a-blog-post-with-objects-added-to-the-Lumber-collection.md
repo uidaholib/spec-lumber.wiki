@@ -98,7 +98,7 @@ NOTE: if you receive a terminal error like this, it means there is an error in t
 
 Here is the error (should be `["category"]` with a closing bracket.
 
-![](https://harvester.lib.uidaho.edu/assets/img/image10.png)
+![](https://harvester.lib.uidaho.edu/assets/img/rake-dev.png)
 
 ### Step 14: stage your changes
 1. Go to the Source Control view in Visual Studio Code
