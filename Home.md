@@ -9,7 +9,7 @@ This wiki should answer questions regarding the style and coding practices requi
 
 ### Preparing Materials
 
-- [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
+- [scanning guidelines](https://uidaholib.github.io/digital-collections-docs/content/scanning/01-scanning-intro.html)
 - [cleaning your text if you've written it in Word](https://github.com/uidaholib/spec-lumber/wiki/Cleaning-Your-Text-if-you've-written-your-post-in-Word)
 
 ### Checklists and Instructions for Creating a Blog Post
@@ -39,3 +39,4 @@ This wiki should answer questions regarding the style and coding practices requi
 
 ### Old Materials for Reference
 - [sending the Harvester monthly newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter)
+- [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
