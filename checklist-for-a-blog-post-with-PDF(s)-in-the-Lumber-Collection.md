@@ -57,12 +57,15 @@ If your terminal does NOT look like this, try the following:
 ### Step 7: generate derivatives of digital objects
 1. in Visual Studio Code, type `rake generate_derivatives` into the terminal and hit Enter. This should create derivatives of the digital object(s) you put into the `Documents/GitHub/spec-lumber/objects/archives` folder.
 
-### Step 8: move derivatives to S: Drive
-1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO `Shared (S:) drive/Webpages/Library/spec/harvester/objects`
+### Step 8: move derivatives to objects server
+1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO the objects server.
+     * NOTE: as of April 2025, objects server replaced 'Shared (S:) drive/Webpages/Library/spec/harvester/objects' as the destination for Harvester images.
      * NOTE: when running the `rake generate_derivatives` command on a .pdf file, it will also generate .jpg files. That's okay - just be sure to transfer the contents of an entire folder to its corresponding folder. 
-     * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Use the color code: 
+     * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Move small into small, thumbs into thumbs, and so on. Use the color code: 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image5.png)
+
+2. if you do not have access to the objects server, send your images and derivatives to the Digital Archivist or another employee with access. Ensure that the items have been received and moved to the server before deleting them from your GitHub folder. 
 
 ### Step 9: create new markdown file in Visual Studio Code
 1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
