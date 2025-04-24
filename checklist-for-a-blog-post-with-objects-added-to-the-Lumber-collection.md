@@ -57,8 +57,9 @@ If your terminal does NOT look like this, try the following:
 1. in Visual Studio Code, type `rake generate_derivatives` into the terminal and hit Enter. This should create derivatives of the digital object(s) you put into the `Documents/GitHub/spec-lumber/objects/archives` folder.
 
 ### Step 8: move derivatives to objects server
-1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO `libobjects.nkn.uidaho.edu\libobjects` (the objects server). 
-     * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Use the color code: 
+1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO the objects server.
+     * NOTE: as of April 2025, objects server replaced 'Shared (S:) drive/Webpages/Library/spec/harvester/objects' as the destination for Harvester images.
+     * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Move small into small, thumbs into thumbs, and so on. Use the color code: 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image5.png)
 
