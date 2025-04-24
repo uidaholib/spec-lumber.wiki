@@ -56,11 +56,13 @@ If your terminal does NOT look like this, try the following:
 ### Step 7: generate derivatives of digital objects
 1. in Visual Studio Code, type `rake generate_derivatives` into the terminal and hit Enter. This should create derivatives of the digital object(s) you put into the `Documents/GitHub/spec-lumber/objects/archives` folder.
 
-### Step 8: move derivatives to S: Drive
-1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO `Shared (S:) drive/Webpages/Library/spec/harvester/objects`
+### Step 8: move derivatives to objects server
+1. move derivatives FROM `Documents/GitHub/spec-lumber/objects` TO `libobjects.nkn.uidaho.edu\libobjects` (the objects server). 
      * NOTE: it's important to move derivatives into the correct folder, or it can lead to broken images. Use the color code: 
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image5.png)
+
+2. if you do not have access to the objects server, send your images and derivatives to the Digital Archivist or another employee with access. Ensure that the items have been received and moved to the server before deleting them from your GitHub folder. 
 
 ### Step 9: create new markdown file in Visual Studio Code
 1. in Visual Studio Code, type `rake new_post title="title of post"` into the terminal and hit the Enter key. A new post should be created in the `_posts` folder (which you can find in the left-hand navigation menu in Visual Studio Code)
@@ -87,7 +89,7 @@ If your terminal does NOT look like this, try the following:
 `{% include feature/image.html objectid="lumber###;lumber###;lumber###" %}`
 
 ### Step 13: preview your post
-1. when the content of your post has been written in Visual Studio Code, you can preview the post by typing `rake dev` into the terminal. Hold down command and click on the server address (e.g., http://127.0.0.1:4000) to open the site preview.
+1. when the content of your post has been written in Visual Studio Code and the images and derivatives have been moved to the objects server, you can preview the post by typing `rake dev` into the terminal. Hold down command and click on the server address (e.g., http://127.0.0.1:4000) to open the site preview.
      * NOTE: the date field at the top must be set for the present day or before. If the date is set for the future, you won't be able to view the post in the preview.
 
 ![](https://raw.githubusercontent.com/uidaholib/spec-lumber/a954276d61764765fb1597ba178c9466ba524c09/assets/img/rake-dev.png)
