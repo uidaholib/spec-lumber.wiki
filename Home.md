@@ -3,9 +3,9 @@
 This wiki should answer questions regarding the style and coding practices required for contributing to the University of Idaho Library's Harvester Blog.
 
 ### Software Related to the Harvester
-- GitHub Desktop
+- [GitHub Desktop](https://collectionbuilder.github.io/cb-docs/docs/software/github/)
      - [cloning a repository that you've never cloned before](https://github.com/uidaholib/spec-lumber/wiki/GitHub-Desktop:-cloning-a-repository-that-you've-never-cloned-before)
-- Visual Studio Code
+- [Visual Studio Code](https://collectionbuilder.github.io/cb-docs/docs/software/texteditor/)
 
 ### Preparing Materials
 
