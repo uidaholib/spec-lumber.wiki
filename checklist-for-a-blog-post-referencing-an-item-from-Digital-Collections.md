@@ -44,7 +44,7 @@ If your terminal does NOT look like this, try the following:
      * NOTE: referencing an existing digital collection for the `cover-image` may require extra fields. See if your collection is in the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. Here are the options:
           * `cover-image-collection`, `cover-image`
           * `cover-image-cdm-collection`, `cover-image-collection`, `cover-image`
-          * `cover-image: [insert link to object]` If neither of the first two options work in the preview, this option will always work. Note that the link should be to the [object](https://digital.lib.uidaho.edu/digital/api/singleitem/image/expforsav/387/default.jpg), not the [object page](https://digital.lib.uidaho.edu/digital/collection/expforsav/id/387)
+          * `cover-image: [insert link to object]` If neither of the first two options work in the preview, this option will always work. Note that the link should be to the [object](https://objects.lib.uidaho.edu/expforest/small/expforsav387_sm.jpg), not the [object page](https://www.lib.uidaho.edu/digital/expforest/items/expforsav387.html)
      * NOTE: check out [Creating a Series and Adding a Post to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series) if your post is part of a series
      * NOTE: tags and categories must be formatted as follows, or it will break:
 
@@ -55,7 +55,7 @@ If your terminal does NOT look like this, try the following:
 2. there are three different types of includes for referencing an existing digital collection, depending on the factors listed in the spreadsheet above. Here are the three options:
      - `{% include feature/digital-image.html collection="path" objectid=“objectid” %}`
      - `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
-     - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}` If neither of the first two options work in the preview, this option is a fail-safe. This option will always work. 
+     - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}` If neither of the first two options work in the preview, this option is a fail-safe that will always work. Note that the *objectid* link should be to the [object](https://objects.lib.uidaho.edu/expforest/small/expforsav387_sm.jpg), and the *link* link should be [object page](https://www.lib.uidaho.edu/digital/expforest/items/expforsav387.html) 
 
 What's the reason behind these complicated include commands? Sometimes the url path for a CollectionBuilder collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add the cdm-collection variable. That's why it's important to check the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. 
 
@@ -63,7 +63,7 @@ The `{% include feature/digital-image.html %} command is iterating over JSON fil
 
 It's also possible that the data included isn't up to date with the data from the collection. In this case, you'll need to download the json file for the collection from [our data lake page](https://www.lib.uidaho.edu/digital/data/), rename it with the url path of the collection, and update the repository. 
 
-This command is also based on collections that have items in CONTENTdm. If you're trying to include items from a standalone collection (like 1918flu), you'll need to treat the item like an [external object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object). 
+This command is also based on collections that have items in CONTENTdm. If you're trying to include items from a standalone collection (like 1918flu), you'll need to treat the item like an [external object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object-(image,-pdf)). 
 
 
 ### Step 7: preview your post
