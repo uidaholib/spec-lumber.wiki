@@ -41,8 +41,7 @@ If your terminal does NOT look like this, try the following:
 
 ### Step 5: add frontmatter to post
 1. in Visual Studio Code, open the new post you just created. Add the top fields as applicable.
-     * NOTE: the `cover-image` should just include a link to the [object](https://digital.lib.uidaho.edu/digital/api/singleitem/image/expforsav/387/default.jpg), not the [object page](https://digital.lib.uidaho.edu/digital/collection/expforsav/id/387)
-     * NOTE: check out [Creating a Series and Adding a Post to a Series](https://github.com/uidaholib/spec-lumber/wiki/Creating-a-Series-and-Adding-a-Post-to-a-Series) if your post is part of a series
+     * NOTE: the `cover-image` should just include a link to the [object](https://objects.lib.uidaho.edu/expforest/small/expforsav387_sm.jpg), not the [object page](https://www.lib.uidaho.edu/digital/expforest/items/expforsav387.html)
      * NOTE: tags and categories must be formatted as follows, or it will break:
 
 ![](https://harvester.lib.uidaho.edu/assets/img/image15.JPG)
