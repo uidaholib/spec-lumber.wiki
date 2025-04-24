@@ -14,12 +14,3 @@
 * **examples of existing content**: Mining Mondays, Oh Dam!, Women's Recreation Wednesday, Wilderness Wednesday
 * **tags**: use the [Getty Art and Architecture Thesaurus](https://www.getty.edu/research/tools/vocabularies/aat/) for image pages (i.e. when adding to the metadata csv) but we can make up whatever we want for the posts. Always use the plural version of a word. Only capitalize if it's a proper name. Add spaces to multi-word tags. Avoid tags that are unhelpful: Idaho, Moscow, University of Idaho, Special Collections, etc.
 * **home page written preview**: make sure the first thing in a post is a paragraph summary of the post? so when a little bit of text previews on the home page, it looks good?
-
-### Tumblr
-* **length of post and type of content**: short, photo-based
-* **number of photos**: one
-* **length of content**: one paragraph
-* **sample topics**: national and university anniversaries, important and fun days (Statehood Day, National Pet Day, Pi Day, etc.), funny or interesting images
-* **linking to digital collection**: after text of post, write: "Photo courtesy of [Collection Title], [box/folder number], [Object ID]" and embed links where appropriate
-* **examples of existing content**: Flowery Fridays, Mountainous Mondays, Now and Then
-* **tags**: anything
