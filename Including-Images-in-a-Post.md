@@ -2,13 +2,16 @@ This is a selection of the relevant includes for Harvester, followed by a brief 
 
 ## Images
 
-'{% include feature/image.html objectid="lumber###" %}'
+`{% include feature/image.html objectid="lumber###" %}`
+
 -Use this include when you want to include an image you have recorded in the lumber spreadsheet and added to the objects server. 
 
-'{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}'
+`{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
+
 -Use this include for digital collections items that were created in the ContentDM era.
 
-'{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}'
+`{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}`
+
 -Use this include for any digital collections item. 
 
 
