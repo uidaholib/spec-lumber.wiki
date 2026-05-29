@@ -60,9 +60,7 @@ If your terminal does NOT look like this, try the following:
 
 What's the reason behind these complicated include commands? Sometimes the url path for a CollectionBuilder collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add the cdm-collection variable. That's why it's important to check the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. 
 
-The `{% include feature/digital-image.html %} command is iterating over JSON files that can be found in the **_data/digcoll/** folder. This data may not be totally current, or it may not be set up to serve your needs. It's possible the collection itself may need updating (check the branch and see when it was last updated, and if it needs to be updated, go ahead and merge the master and then let Olivia and Evan know). 
-
-It's also possible that the data included isn't up to date with the data from the collection. In this case, you'll need to download the json file for the collection from [our data lake page](https://www.lib.uidaho.edu/digital/data/), rename it with the url path of the collection, and update the repository. 
+The `{% include feature/digital-image.html %} command is iterating over JSON files that can be found in the **_data/digcoll/** folder. This data may not be totally current, or it may not be set up to serve your needs. It's possible the collection itself may need updating (check the branch and see when it was last updated, and if it needs to be updated, go ahead and merge the master and then let Olivia and Evan know).  
 
 This command is also based on collections that have items in CONTENTdm. If you're trying to include items from a standalone collection (like 1918flu), you'll need to treat the item like an [external object](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-referencing-an-external-digital-object-(image,-pdf)). 
 
