@@ -52,10 +52,10 @@ If your terminal does NOT look like this, try the following:
 
 ### Step 6: add digital objects to post
 1. See if your collection is in the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet
-2. there are three different types of includes for referencing an existing digital collection, depending on the factors listed in the spreadsheet above. Here are the three options:
-     - `{% include feature/digital-image.html collection="path" objectid=“objectid” %}`
+2. there are different types of includes for referencing an existing digital collection, depending on the factors listed in the spreadsheet above. Here are the options:
      - `{% include feature/digital-image.html cdm-collection="cdmid" collection="path" objectid="objectid" %}`
-     - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}` If neither of the first two options work in the preview, this option is a fail-safe that will always work. Note that the *objectid* link should be to the [object](https://objects.lib.uidaho.edu/expforest/small/expforsav387_sm.jpg), and the *link* link should be [object page](https://www.lib.uidaho.edu/digital/expforest/items/expforsav387.html) 
+          - Use for digital collections items with ContentDM metadata
+     - `{% include feature/image.html objectid="link to object" link="link to page" caption="caption" %}` This option will always work. Note that the *objectid* link should be to the [object](https://objects.lib.uidaho.edu/expforest/small/expforsav387_sm.jpg), and the *link* link should be [object page](https://www.lib.uidaho.edu/digital/expforest/items/expforsav387.html) 
 
 What's the reason behind these complicated include commands? Sometimes the url path for a CollectionBuilder collection is slightly different than its CONTENTdm collection url path. If that is the case, you'll need to add the cdm-collection variable. That's why it's important to check the [Digital Collections and Paths For Harvester](https://docs.google.com/spreadsheets/d/1y0PPpEhYQp5Uxc9ssgKglKJUxbsbDQryyzNx8HHjCac/edit?usp=sharing) spreadsheet. 
 
