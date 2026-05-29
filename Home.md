@@ -35,9 +35,9 @@ This wiki should answer questions regarding the style and coding practices requi
 
 ### Main Web Checklists and Instructions (NOT related to Harvester)
 - [General overview for updating Spec pages on the main Library website](https://github.com/uidaholib/spec-lumber/wiki/general-overview:-updating-Spec-pages-on-the-main-Library-website)
-- [Updating the Browse page list of all collections](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Browse-page)
 
 ### Old Materials for Reference
 - [Sending the Harvester monthly newsletter](https://github.com/uidaholib/spec-lumber/wiki/sending-the-Harvester-monthly-newsletter)
 - [Style Guide](https://github.com/uidaholib/spec-lumber/wiki/Style-Guide)
 - [Updating the Accessions List](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Accessions-List)
+- [Updating the Browse page list of all collections](https://github.com/uidaholib/spec-lumber/wiki/updating-the-Browse-page)
