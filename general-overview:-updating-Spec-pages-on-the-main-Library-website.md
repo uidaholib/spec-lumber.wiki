@@ -63,8 +63,8 @@ Please refer to Step 14-16 of [Checklist for a Blog Post with Objects Added to t
 - to Commit changes, see [Step 15](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-15-commit-your-changes)
 - to Push changes, see [Step 16](https://github.com/uidaholib/spec-lumber/wiki/checklist-for-a-blog-post-with-objects-added-to-the-Lumber-collection#step-16-push-your-changes)
 
-### Step 7: email Evan and Olivia
-This is important! Unlike the Harvester, all changes that we make to the main Library website have to be approved and made live by Evan or Olivia. Email them both at the same time with this information:
+### Step 7: contact Website Team
+This is important! Unlike the Harvester, all changes that we make to the main Library website have to be approved and made live by someone on the Website Team. Email or send a Teams message with the following info:
 - you just pushed some changes to the main-web-redesign_draft repository
 - give a brief summary of what your changes are so they know what to look for
 - let them know if there's any timeframe when you need the changes by (if there's no rush on the request, let them know)
